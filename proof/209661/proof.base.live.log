@@ -1,0 +1,55 @@
+AssertionError: no attachment_error blocks: expected [ …(2) ] to have a length of +0 but got 2
+
+- Expected
++ Received
+
+- 0
++ 2
+
+ ❯ src/gateway/zz-proof-live-media.e2e.test.ts:231:53
+    229|         .map((b) => (b as { text?: string }).text ?? "")
+    230|         .join("\n");
+    231|       expect(errors1, "no attachment_error blocks").toHaveLength(0);
+       |                                                     ^
+    232|       expect(attachments1, "exactly one attachment").toHaveLength(1);
+    233|       expect((attachments1[0] as { attachment?: { label?: string } }).…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  14:28:00
+   Duration  282.01s (transform 71%, tests 16%, setup 11%, import 2%, worker 1%)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/gateway/zz-proof-live-media.e2e.test.ts > PR #209661 proof — real Gateway + real Kimi model, spaced MEDIA path > delivers spaced workspace-relative MEDIA path as one attachment with clean caption
+AssertionError: no attachment_error blocks: expected [ …(2) ] to have a length of +0 but got 2
+
+- Expected
++ Received
+
+- 0
++ 2
+
+ ❯ src/gateway/zz-proof-live-media.e2e.test.ts:231:53
+    229|         .map((b) => (b as { text?: string }).text ?? "")
+    230|         .join("\n");
+    231|       expect(errors1, "no attachment_error blocks").toHaveLength(0);
+       |                                                     ^
+    232|       expect(attachments1, "exactly one attachment").toHaveLength(1);
+    233|       expect((attachments1[0] as { attachment?: { label?: string } }).…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  14:28:00
+   Duration  282.03s (transform 71%, tests 16%, setup 11%, import 2%, worker 1%)
+
+[vitest-workers] verifying completed generation before cleanup
+[vitest-workers] retained completed compiler outputs for reuse
+[test] FAILED (exit 1)

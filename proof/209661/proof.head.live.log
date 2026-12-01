@@ -1,0 +1,49 @@
+[openclaw] Staging pinned Bun fork openclaw-v1.4.4-20261026-191755ec11-webkit-b82bc917e9 (one-time download)…
+[openclaw] Bun fork unavailable (could not stage the pinned fork: Command failed: /bin/bash /media/vdc/OpenClaw/scripts/stage-openclaw-bun.sh /home/0668000666/.cache/openclaw/bun/openclaw-v1.4.4-20261026-191755ec11-webkit-b82bc917e9/linux-x64/.stage-3ApEid linux x64); using Node. Set OPENCLAW_VITEST_RUNTIME=node to silence.
+
+ RUN  v5.0.5 /media/vdc/OpenClaw
+
+
+ RUN  v5.0.5 /media/vdc/OpenClaw
+
+[vitest] still running with no output for 30000ms.
+stdout | src/gateway/zz-proof-live-media.e2e.test.ts
+[live] loaded 6 env vars from ~/.profile
+
+stdout | src/gateway/zz-proof-live-media.e2e.test.ts
+[live] loaded 6 env vars from ~/.profile
+
+[vitest-workers] local cache hit after 14322ms
+[vitest-workers] reused local compiler outputs
+[vitest-workers] prepared 6aee048a1177 in 14493ms (20722 inputs, 26122 outputs)
+[vitest] still running with no output for 30000ms.
+stdout | src/gateway/zz-proof-live-media.e2e.test.ts > PR #209661 proof — real Gateway + real Kimi model, spaced MEDIA path > delivers spaced workspace-relative MEDIA path as one attachment with clean caption
+PROOF-TURN1-CONTENT=[{"type":"text","text":"Report ready"},{"type":"attachment","attachment":{"artifactId":"artifact_managed_media_f254d88d-eff0-4842-9b4e-6bbb3c024e74","url":"/api/chat/media/outgoing/agent%3Amedia-proof%3Amedia-proof/f254d88d-eff0-4842-9b4e-6bbb3c024e74/full","kind":"document","label":"Sample Report.pdf","mimeType":"application/pdf","sizeBytes":22}}]
+
+stdout | src/gateway/zz-proof-live-media.e2e.test.ts > PR #209661 proof — real Gateway + real Kimi model, spaced MEDIA path > delivers spaced workspace-relative MEDIA path as one attachment with clean caption
+PROOF-TURN1-CONTENT=[{"type":"text","text":"Report ready"},{"type":"attachment","attachment":{"artifactId":"artifact_managed_media_f254d88d-eff0-4842-9b4e-6bbb3c024e74","url":"/api/chat/media/outgoing/agent%3Amedia-proof%3Amedia-proof/f254d88d-eff0-4842-9b4e-6bbb3c024e74/full","kind":"document","label":"Sample Report.pdf","mimeType":"application/pdf","sizeBytes":22}}]
+
+stdout | src/gateway/zz-proof-live-media.e2e.test.ts > PR #209661 proof — real Gateway + real Kimi model, spaced MEDIA path > delivers spaced workspace-relative MEDIA path as one attachment with clean caption
+PROOF-TURN2-CONTENT=[{"type":"text","text":"Albums ready"},{"type":"attachment","attachment":{"artifactId":"artifact_managed_media_03a17986-0b19-4524-8674-b51590da67e8","url":"/api/chat/media/outgoing/agent%3Amedia-proof%3Amedia-proof/03a17986-0b19-4524-8674-b51590da67e8/full","kind":"document","label":"one.pdf","mimeType":"application/pdf","sizeBytes":19}},{"type":"attachment","attachment":{"artifactId":"artifact_managed_media_a3c354bb-a740-42da-ae2d-50d94ca30c3c","url":"/api/chat/media/outgoing/agent%3Amedia-proof%3Amedia-proof/a3c354bb-a740-42da-ae2d-50d94ca30c3c/full","kind":"document","label":"two.pdf","mimeType":"application/pdf","sizeBytes":19}}]
+
+stdout | src/gateway/zz-proof-live-media.e2e.test.ts > PR #209661 proof — real Gateway + real Kimi model, spaced MEDIA path > delivers spaced workspace-relative MEDIA path as one attachment with clean caption
+PROOF-TURN2-CONTENT=[{"type":"text","text":"Albums ready"},{"type":"attachment","attachment":{"artifactId":"artifact_managed_media_03a17986-0b19-4524-8674-b51590da67e8","url":"/api/chat/media/outgoing/agent%3Amedia-proof%3Amedia-proof/03a17986-0b19-4524-8674-b51590da67e8/full","kind":"document","label":"one.pdf","mimeType":"application/pdf","sizeBytes":19}},{"type":"attachment","attachment":{"artifactId":"artifact_managed_media_a3c354bb-a740-42da-ae2d-50d94ca30c3c","url":"/api/chat/media/outgoing/agent%3Amedia-proof%3Amedia-proof/a3c354bb-a740-42da-ae2d-50d94ca30c3c/full","kind":"document","label":"two.pdf","mimeType":"application/pdf","sizeBytes":19}}]
+
+ ✓ src/gateway/zz-proof-live-media.e2e.test.ts > PR #209661 proof — real Gateway + real Kimi model, spaced MEDIA path > delivers spaced workspace-relative MEDIA path as one attachment with clean caption 49255ms
+ ✓ src/gateway/zz-proof-live-media.e2e.test.ts (1 test) 49287ms
+   ✓ PR #209661 proof — real Gateway + real Kimi model, spaced MEDIA path (1)
+     ✓ delivers spaced workspace-relative MEDIA path as one attachment with clean caption 49255ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  14:24:01
+   Duration  122.55s (tests 41%, setup 27%, transform 26%, import 5%, worker 2%)
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  14:24:01
+   Duration  122.56s (tests 41%, setup 27%, transform 26%, import 5%, worker 2%)
+
+[vitest-workers] verifying completed generation before cleanup
+[vitest-workers] retained completed compiler outputs for reuse
