@@ -292,6 +292,35 @@ describe("agents set-identity command", () => {
     });
   });
 
+  it("targets the --workspace agent instead of the identity-file source agent", async () => {
+    const { root, workspace: writerDir } = await createIdentityWorkspace("writer");
+    const supportDir = path.join(root, "support");
+    await fs.mkdir(supportDir, { recursive: true });
+    const identityPath = await writeIdentityFile(writerDir, [
+      "- Name: Editor",
+      "- Theme: Customer help",
+    ]);
+    setAgents({
+      entries: {
+        writer: { workspace: writerDir, identity: { name: "Writer" } },
+        support: { workspace: supportDir, identity: { name: "Support" } },
+      },
+    });
+
+    const payload = await jsonIdentity({
+      workspace: supportDir,
+      identityFile: identityPath,
+      name: "Support Desk",
+    });
+
+    expect(payload).toMatchObject({ agentId: "support", identity: { name: "Support Desk" } });
+    expect(writtenAgent("support")?.identity).toEqual({
+      name: "Support Desk",
+      theme: "Customer help",
+    });
+    expect(writtenAgent("writer")?.identity).toEqual({ name: "Writer" });
+  });
+
   it("does not persist --workspace and reports the stored workspace separately", async () => {
     const { root, workspace: storedWorkspace } = await createIdentityWorkspace("stored");
     const workspaceLocator = path.join(root, "My workspace");
