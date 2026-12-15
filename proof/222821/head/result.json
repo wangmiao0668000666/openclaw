@@ -1,0 +1,523 @@
+{
+  "mode": "head",
+  "port": 42638,
+  "servedAssets": [
+    {
+      "src": "/assets/index-BcMB6YW6.js",
+      "servedSha256": "ba7b69fc867ac1136ecf0b53d74291553074c5d826048aa84cd0821a6bc58225",
+      "localSha256": "ba7b69fc867ac1136ecf0b53d74291553074c5d826048aa84cd0821a6bc58225",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/rolldown-runtime-CNOWq4Kh.js",
+      "servedSha256": "2d8d100f1a8f491dcf0b1adcd5d5f59a48dfd1683b8123c97785039b0e72e99d",
+      "localSha256": "2d8d100f1a8f491dcf0b1adcd5d5f59a48dfd1683b8123c97785039b0e72e99d",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/control-ui-connection-3qz5rvXm.js",
+      "servedSha256": "d6102a8b4bd8d321d73d135ea45a007f66e154d2193468766108f7add9411ed4",
+      "localSha256": "d6102a8b4bd8d321d73d135ea45a007f66e154d2193468766108f7add9411ed4",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/device-signing-runtime-DkZWg7WY.js",
+      "servedSha256": "7b8cd6ea8ebb3ff8825a6952e3d1eaff3746a76cd99205128cca03a3be1472bf",
+      "localSha256": "7b8cd6ea8ebb3ff8825a6952e3d1eaff3746a76cd99205128cca03a3be1472bf",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-route-entry-C2FVKEne.js",
+      "servedSha256": "d0e8b5883455e38efb463ce2e203b03620143d4abddc3121687faab09310dee9",
+      "localSha256": "d0e8b5883455e38efb463ce2e203b03620143d4abddc3121687faab09310dee9",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/control-ui-boot-chat-CuQ_aCc2.js",
+      "servedSha256": "a611b959064ac1e9ff53771af99b9b73a1c3c403008d0e0f62288c66d98bc675",
+      "localSha256": "a611b959064ac1e9ff53771af99b9b73a1c3c403008d0e0f62288c66d98bc675",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/control-ui-boot-shared-BYyGSp1j.js",
+      "servedSha256": "757c2c408cc142623a546783782b75ddc2ef8fb2b93cd7378be7bd390b0acdc2",
+      "localSha256": "757c2c408cc142623a546783782b75ddc2ef8fb2b93cd7378be7bd390b0acdc2",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": true
+    },
+    {
+      "src": "/assets/solid-runtime-B_Yq4zcP.js",
+      "servedSha256": "ac48b59cecb64c9f3af15248daccdde6b28fc9cab69cd58f7f2373dd41d02137",
+      "localSha256": "ac48b59cecb64c9f3af15248daccdde6b28fc9cab69cd58f7f2373dd41d02137",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/control-ui-boot-shared-styles-CT4LZxK6.js",
+      "servedSha256": "1a691138682c4543ab77f0ea1c8829c834a05601181edbc32dfa7144110e90b0",
+      "localSha256": "1a691138682c4543ab77f0ea1c8829c834a05601181edbc32dfa7144110e90b0",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/navigation-helpers-CjZdBmEG.js",
+      "servedSha256": "893365d31356103a6d05f16c9a94fec9a83d349d9085b8b300a88743a1c2cecc",
+      "localSha256": "893365d31356103a6d05f16c9a94fec9a83d349d9085b8b300a88743a1c2cecc",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/deferred-ui-support-BK86Kl0A.js",
+      "servedSha256": "bca9ebd02b350a9f1c3672513661f02155dc4773a38ab9c5d9f15ebdb6a6c48d",
+      "localSha256": "bca9ebd02b350a9f1c3672513661f02155dc4773a38ab9c5d9f15ebdb6a6c48d",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/control-ui-boot-chat-styles-R1ezDtAT.js",
+      "servedSha256": "273570f9da581452386a6dce2b7d265e40f44188bd26e98677f723dea6897967",
+      "localSha256": "273570f9da581452386a6dce2b7d265e40f44188bd26e98677f723dea6897967",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-transcript-runtime-DgOxIzRU.js",
+      "servedSha256": "14b34ee014f36eb58ccbda9dba24d33ec9ee48b69f41f035449e4cee9f6642f3",
+      "localSha256": "14b34ee014f36eb58ccbda9dba24d33ec9ee48b69f41f035449e4cee9f6642f3",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/markdown-runtime-COX9XHr9.js",
+      "servedSha256": "dc3d9813a8bba198b189f1db742072b6c941943ca5564532de2b8665d80993ab",
+      "localSha256": "dc3d9813a8bba198b189f1db742072b6c941943ca5564532de2b8665d80993ab",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/virtual-core-runtime-LhyriIY5.js",
+      "servedSha256": "5053223930ef500476d589e17ff0301224509b9ec89b3904ee4b9db6f125522d",
+      "localSha256": "5053223930ef500476d589e17ff0301224509b9ec89b3904ee4b9db6f125522d",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/app-sidebar-online-BRYiX8pC.js",
+      "servedSha256": "c232f1a837b73046817a5741f33598c05dec0fc8e41c7af0930eaefb4dcc9c83",
+      "localSha256": "c232f1a837b73046817a5741f33598c05dec0fc8e41c7af0930eaefb4dcc9c83",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-interaction-runtime-DZC0BqSo.js",
+      "servedSha256": "5754b4fdaac06dbed82e50b4e0bc3da4a009db05e6655008a3d734c65436a8ac",
+      "localSha256": "5754b4fdaac06dbed82e50b4e0bc3da4a009db05e6655008a3d734c65436a8ac",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/composer-invocation-menus-B2k8uZKT.js",
+      "servedSha256": "62634f879bccfcd90531ac78c153d7610a684ccece15f52f69f482793366f010",
+      "localSha256": "62634f879bccfcd90531ac78c153d7610a684ccece15f52f69f482793366f010",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/server-prefs-write-batch-Du7EpBCq.js",
+      "servedSha256": "7e0ee0db25da0c1aa4711953d6e8337d7c4fdac50f71d3c7e7626527b79a7424",
+      "localSha256": "7e0ee0db25da0c1aa4711953d6e8337d7c4fdac50f71d3c7e7626527b79a7424",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/user-prefs-request-B5gG5Cu4.js",
+      "servedSha256": "38b022b3d1a4a004e2db4a3df1b4e215b5e9dae687d72520707b1d068c207959",
+      "localSha256": "38b022b3d1a4a004e2db4a3df1b4e215b5e9dae687d72520707b1d068c207959",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/server-prefs-profile-runtime-Sdcro8lb.js",
+      "servedSha256": "5ae133b7e07663f3edfee90c52310b899014dd2d45427db01965fa063c5ef256",
+      "localSha256": "5ae133b7e07663f3edfee90c52310b899014dd2d45427db01965fa063c5ef256",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/mcp-app-catalog-Dmdcpk-m.js",
+      "servedSha256": "33c773e8beee04586ac74c4f312bd4fb49428712b02c79ed4f225f4b4fd1a190",
+      "localSha256": "33c773e8beee04586ac74c4f312bd4fb49428712b02c79ed4f225f4b4fd1a190",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/control-ui-boot-new-styles-BRiJyWn0.js",
+      "servedSha256": "37405b2bc6171b00158593cf51c3e8ada5721e2a91379c943a4ca980f3a838d7",
+      "localSha256": "37405b2bc6171b00158593cf51c3e8ada5721e2a91379c943a4ca980f3a838d7",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/app-shell-idle.runtime-DYIPNTpN.js",
+      "servedSha256": "6abaf8f66f9c59f75e2ddaaa12c141d7f6c2cf902927dd04857ff55a6c0d4542",
+      "localSha256": "6abaf8f66f9c59f75e2ddaaa12c141d7f6c2cf902927dd04857ff55a6c0d4542",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-details-processes-presentation-Dr-YyULT.js",
+      "servedSha256": "cd72659945a90f515ae48e25b608ce0d6cb1c00f5a36bd3a2bc33c583daa9f34",
+      "localSha256": "cd72659945a90f515ae48e25b608ce0d6cb1c00f5a36bd3a2bc33c583daa9f34",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/state-DETaWva3.js",
+      "servedSha256": "edaac0f02aea19e2ce0d226626236aa2d6df101db6007e9aa2af2913262b1750",
+      "localSha256": "edaac0f02aea19e2ce0d226626236aa2d6df101db6007e9aa2af2913262b1750",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/jobs-BbSwPvMx.js",
+      "servedSha256": "bd26f1e78ca32834784006f3688d42c1419a858d812cdc2580932e6b95c1a067",
+      "localSha256": "bd26f1e78ca32834784006f3688d42c1419a858d812cdc2580932e6b95c1a067",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/processes-panel-data-CzgObMkJ.js",
+      "servedSha256": "793edb149069fcb2bf0a4cdba53a9a981ff402a4917dc3d711ffc95dde720790",
+      "localSha256": "793edb149069fcb2bf0a4cdba53a9a981ff402a4917dc3d711ffc95dde720790",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-outputs-data-C9n2Y5nG.js",
+      "servedSha256": "8c2facbca2aa4aafbffe4f9ad96337bee031876838cb207773f4e5e16177f221",
+      "localSha256": "8c2facbca2aa4aafbffe4f9ad96337bee031876838cb207773f4e5e16177f221",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-details-people-data-beNuCBQP.js",
+      "servedSha256": "e1f1a9db97f42112c126fdbe23859e2b669ff802add5df55b190313775374b0c",
+      "localSha256": "e1f1a9db97f42112c126fdbe23859e2b669ff802add5df55b190313775374b0c",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-details-observers-CJKPBbpV.js",
+      "servedSha256": "8d7e7d6f71e9819f24264769303422b563abdc102f65e3e9a1292730a56a6476",
+      "localSha256": "8d7e7d6f71e9819f24264769303422b563abdc102f65e3e9a1292730a56a6476",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/route-controls-runtime-C2aMXVdy.js",
+      "servedSha256": "b9157c8aebe6cadc73005a34269ace0b462ceb96495f541cba6ab27b82287ef4",
+      "localSha256": "b9157c8aebe6cadc73005a34269ace0b462ceb96495f541cba6ab27b82287ef4",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-composer-queue-_iGmK9cg.js",
+      "servedSha256": "33bc0c68f0da6c52ed031ca9cd314f6177d00b42f9cb2ea5dbacdf7c565a1949",
+      "localSha256": "33bc0c68f0da6c52ed031ca9cd314f6177d00b42f9cb2ea5dbacdf7c565a1949",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/composer-queue-content-CzR77FQj.js",
+      "servedSha256": "2439f32742f8da1a6d7cbbc2a07bf238f19fdd38e3408c9d3afb9c8af242ef90",
+      "localSha256": "2439f32742f8da1a6d7cbbc2a07bf238f19fdd38e3408c9d3afb9c8af242ef90",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/composer-skill-reference-CtIx-_Fp.js",
+      "servedSha256": "2c721d4eb1ec7a8f16ec8a15b95abaed02885dbfb2b54977b5a0c0d1084105f7",
+      "localSha256": "2c721d4eb1ec7a8f16ec8a15b95abaed02885dbfb2b54977b5a0c0d1084105f7",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-effort-picker-panel-r4swA-Bu.js",
+      "servedSha256": "66fcbf20115bd40bc503f1f8e65ef5517e7ac54e2009b5e4f36c3e2f99b178f4",
+      "localSha256": "66fcbf20115bd40bc503f1f8e65ef5517e7ac54e2009b5e4f36c3e2f99b178f4",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/settings-controls-runtime-D_t1kNJa.js",
+      "servedSha256": "b21c26670aa1cd97a9748994fe3968613486240d2eef7b60b6ffca365f0cf15e",
+      "localSha256": "b21c26670aa1cd97a9748994fe3968613486240d2eef7b60b6ffca365f0cf15e",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-composer-plus-menu-content-CS9m52vF.js",
+      "servedSha256": "b09e55ebddcec592801850194fafd540f23766a4949eedb6c52bd47999daae08",
+      "localSha256": "b09e55ebddcec592801850194fafd540f23766a4949eedb6c52bd47999daae08",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-composer-plus-menu-content-BoKEPTML.js",
+      "servedSha256": "5a11db897c3f51a9c19723cc7bde36087b4b2866583605b459a94a3d41d8153e",
+      "localSha256": "5a11db897c3f51a9c19723cc7bde36087b4b2866583605b459a94a3d41d8153e",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/plugin-artwork-EIwhiHPq.js",
+      "servedSha256": "c91c8c8edd4557eba55078990e4d9b644fb43abeb5412e916399bd5abcc0022e",
+      "localSha256": "c91c8c8edd4557eba55078990e4d9b644fb43abeb5412e916399bd5abcc0022e",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/plugin-catalog-runtime-DTkbG_Is.js",
+      "servedSha256": "109538b13835007502d7461d15a3cd62cc96dfbf6de32db7d55d669cb8d41490",
+      "localSha256": "109538b13835007502d7461d15a3cd62cc96dfbf6de32db7d55d669cb8d41490",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/control-ui-boot-new-AM_hUme8.js",
+      "servedSha256": "b91b5ec02ed02b3b8c0d1e53166e05d4017196125699f46a0beb49508eed6688",
+      "localSha256": "b91b5ec02ed02b3b8c0d1e53166e05d4017196125699f46a0beb49508eed6688",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/en-plugin-management-Br7OEpAU.js",
+      "servedSha256": "61653520285fe453038bce39e2ff6d02df3ca51d85f14cbf38790492e74ad510",
+      "localSha256": "61653520285fe453038bce39e2ff6d02df3ca51d85f14cbf38790492e74ad510",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/command-discovery-english-CBRc52ou.js",
+      "servedSha256": "11355bc17aa0b7bee0de34b6cbe44830145b1db20648e1c91170e0bc1afa25ce",
+      "localSha256": "11355bc17aa0b7bee0de34b6cbe44830145b1db20648e1c91170e0bc1afa25ce",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/en-chat-composer-menu-Dm4-CECR.js",
+      "servedSha256": "a116f91ac8f80a6f23c851e517314f4c7dd200071ec5901087e892e0c062f1ff",
+      "localSha256": "a116f91ac8f80a6f23c851e517314f4c7dd200071ec5901087e892e0c062f1ff",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-composer-resource-menu-CgOFKqwp.js",
+      "servedSha256": "c84b2b907d31b26f37fd3f9f5541a3abe7d0e2ec43c18ede74578813cff79653",
+      "localSha256": "c84b2b907d31b26f37fd3f9f5541a3abe7d0e2ec43c18ede74578813cff79653",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-header-panel-menu-content-BiEnbnBE.js",
+      "servedSha256": "7305fc94c563e7e2af4bbaff404f09b6dd99bdd61eb53f986a25dbb41ce410a5",
+      "localSha256": "7305fc94c563e7e2af4bbaff404f09b6dd99bdd61eb53f986a25dbb41ce410a5",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/board-widget-menu-YqBjCk2_.js",
+      "servedSha256": "e7575df9aaef316942c6572989180249a967360ef3ccdaf93deb9e10e5a83be6",
+      "localSha256": "e7575df9aaef316942c6572989180249a967360ef3ccdaf93deb9e10e5a83be6",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/en-board-pXY8ATIU.js",
+      "servedSha256": "fc029d29eba5329c852af1d41042b722b54ef70b23f8f26523f72bddf30deffe",
+      "localSha256": "fc029d29eba5329c852af1d41042b722b54ef70b23f8f26523f72bddf30deffe",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-quick-action--3o9Qbeu.js",
+      "servedSha256": "d89795525380f3a87a1ec1e56b2dfb238bde0b10161b429a8c19e4be3bb8c377",
+      "localSha256": "d89795525380f3a87a1ec1e56b2dfb238bde0b10161b429a8c19e4be3bb8c377",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-sidebar-region.runtime-CtpgyHAo.js",
+      "servedSha256": "dc4ddd486b1001b3d857f6216ce4f2b7a40edf16183c5346251b3f23a145878a",
+      "localSha256": "dc4ddd486b1001b3d857f6216ce4f2b7a40edf16183c5346251b3f23a145878a",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/panel-tab-strip-solid-DmIjsdKy.js",
+      "servedSha256": "625229922cd2a5bdd4caa872a1001456a4ccf32a590ef2a9fcbbc07c3ebc249c",
+      "localSha256": "625229922cd2a5bdd4caa872a1001456a4ccf32a590ef2a9fcbbc07c3ebc249c",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/panel-hosted-tabs-C4cjAhdY.js",
+      "servedSha256": "82ba99be541227336b5857a7c814045f87096ab4828d4b54f0a6e2e9fae780c0",
+      "localSha256": "82ba99be541227336b5857a7c814045f87096ab4828d4b54f0a6e2e9fae780c0",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/panel-empty-state-3NRsugBC.js",
+      "servedSha256": "aa843ff4614f64f1204196d022a38321e919d79722586cd23a84ba70b44ce3b9",
+      "localSha256": "aa843ff4614f64f1204196d022a38321e919d79722586cd23a84ba70b44ce3b9",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/board-session-surface-CFGWn3X5.js",
+      "servedSha256": "80fda8b63ee118f526cc0d214c99e8b1cc985bf2c9dc504bf914b0645d99a116",
+      "localSha256": "80fda8b63ee118f526cc0d214c99e8b1cc985bf2c9dc504bf914b0645d99a116",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/plugin-svg-icon-CdbTYJlB.js",
+      "servedSha256": "ab24134f76c2daaf85c2922e779614b0eaa4f87e1d8e5545a59fdd21953c46fe",
+      "localSha256": "ab24134f76c2daaf85c2922e779614b0eaa4f87e1d8e5545a59fdd21953c46fe",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/chat-detail-slot-view-CTmAc9Bl.js",
+      "servedSha256": "57063a8d74410e9dab178cd555fc55181dda8761796e1eb690eb4f5ef0a98115",
+      "localSha256": "57063a8d74410e9dab178cd555fc55181dda8761796e1eb690eb4f5ef0a98115",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/new-session-page-entry-CT4qU0Dg.js",
+      "servedSha256": "384950eac14348b11619d3e3cd9668c15926f25d26f67581a1dd4dee3ee7f74d",
+      "localSha256": "384950eac14348b11619d3e3cd9668c15926f25d26f67581a1dd4dee3ee7f74d",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    },
+    {
+      "src": "/assets/creation-composer-render-BaE2W2N9.js",
+      "servedSha256": "a4b4fc6549cf5f380d328cedb45683b6b24a94d021dd4495588b1746617d2406",
+      "localSha256": "a4b4fc6549cf5f380d328cedb45683b6b24a94d021dd4495588b1746617d2406",
+      "byteIdentical": true,
+      "hasLiveTerminalCode": false
+    }
+  ],
+  "gatewayPersistenceFailureLogged": true,
+  "gatewayPersistenceErrors": [
+    "2026-12-15T07:30:45.399+00:00 [agent/embedded] agent cleanup failed: runId=8cd41d4e-92ca-4ce3-9cb2-571b3f3898df sessionId=95fcd43c-2d6e-4422-9ee0-88f9ad1f91a0 step=openclaw-trajectory-flush error=SQLite worker stopped before its result was received: database or disk is full | ERR_SQLITE_ERROR",
+    "2026-12-15T07:30:45.445+00:00 [diagnostic] lane task error: lane=main durationMs=2961 error=\"SQLite worker stopped before its result was received: database or disk is full | outcome-unknown\" errorName=SqliteWorkerError taskKind=turn sessionKey=agent:main:proof-222821 runId=8cd41d4e-92ca-4ce3-9cb2-571b3f3898df modelFallbackCandidate=true",
+    "2026-12-15T07:30:45.464+00:00 Embedded agent failed before reply: SQLite worker stopped before its result was received: database or disk is full | outcome-unknown",
+    "2026-12-15T07:30:46.356+00:00 [usage-cost-cache] background refresh failed: SQLite worker stopped before its result was received: database or disk is full | ERR_SQLITE_ERROR error={\"name\":\"SqliteWorkerError\",\"message\":\"SQLite worker stopped before its result was received: database or disk is full\",\"errorCode\":\"outcome-unknown\",\"stack\":\"SqliteWorkerError: SQLite worker stopped before its result was received: database or disk is full\\n    at finishFailed (file:///data/openclaw-test/ui-222821/head/",
+    "2026-12-15T07:30:47.738+00:00 [sessions] sessions.patch: target failed for agent:main:proof-222821: SQLite worker stopped before its result was received: database or disk is full | ERR_SQLITE_ERROR",
+    "2026-12-15T07:30:49.838+00:00 [state/agent-db] Agent database cleanup failed: SQLite worker stopped before its result was received: database or disk is full | ERR_SQLITE_ERROR"
+  ],
+  "terminalEvents": [
+    {
+      "kind": "chat",
+      "state": "final",
+      "runId": "4b37280f-6561-44a4-9773-96f50acd9f52",
+      "hasMessage": true
+    },
+    {
+      "kind": "chat",
+      "state": "error",
+      "runId": "8cd41d4e-92ca-4ce3-9cb2-571b3f3898df",
+      "hasMessage": false,
+      "errorMessage": "OpenClaw couldn't confirm the last update to this conversation. Some work may have been saved. Wait for current work to finish, then reopen the conversation and check its history before trying again. If it still fails, restart OpenClaw."
+    }
+  ],
+  "preReload": {
+    "recaps": [
+      "Interrupted"
+    ],
+    "interruptedNearReply": true,
+    "hasPartialText": true,
+    "hasGoodReply": true,
+    "threadTail": "First prompt: please reply with the saved baseline.\n\nG\nJust now\n\nBASELINE_SAVED_REPLY_222821\n\nProofAssistant\nJust now\n\nSecond prompt: stream partial answer then hit persistence failure.\n\nG\nJust now\n\nUNSAVED_PARTIAL_REPLY_222821 (tail)\n\nInterrupted\nProofAssistant\nJust now"
+  },
+  "afterReload5s": {
+    "recaps": [
+      "Interrupted"
+    ],
+    "interruptedNearReply": true,
+    "hasPartialText": true,
+    "hasGoodReply": true,
+    "threadTail": "First prompt: please reply with the saved baseline.\n\nG\nJust now\n\nBASELINE_SAVED_REPLY_222821\n\nProofAssistant\nJust now\n\nSecond prompt: stream partial answer then hit persistence failure.\n\nG\nJust now\n\nUNSAVED_PARTIAL_REPLY_222821 (tail)\n\nInterrupted\nProofAssistant\nJust now"
+  },
+  "afterReload11s": {
+    "recaps": [
+      "Interrupted"
+    ],
+    "interruptedNearReply": true,
+    "hasPartialText": true,
+    "hasGoodReply": true,
+    "threadTail": "First prompt: please reply with the saved baseline.\n\nG\nJust now\n\nBASELINE_SAVED_REPLY_222821\n\nProofAssistant\nJust now\n\nSecond prompt: stream partial answer then hit persistence failure.\n\nG\nJust now\n\nUNSAVED_PARTIAL_REPLY_222821 (tail)\n\nInterrupted\nProofAssistant\nJust now"
+  },
+  "rawSnapshot": {
+    "databases": [
+      "openclaw-chat-snapshots",
+      "openclaw-control-ui"
+    ],
+    "records": [
+      {
+        "store": "sidebarSnapshots",
+        "key": "scope:[redacted]\u0000sidebar:\"gateway-owner\"",
+        "messageCount": 0,
+        "liveTerminalRows": []
+      },
+      {
+        "store": "snapshotMetadata",
+        "key": "scope:[redacted]\u0000agent:main:proof-222821",
+        "messageCount": 0,
+        "liveTerminalRows": []
+      },
+      {
+        "store": "snapshots",
+        "key": "scope:[redacted]\u0000agent:main:proof-222821",
+        "messageCount": 5,
+        "liveTerminalRows": [
+          {
+            "runId": "8cd41d4e-92ca-4ce3-9cb2-571b3f3898df",
+            "disposition": "error"
+          }
+        ]
+      }
+    ]
+  },
+  "freshContext": {
+    "recaps": [],
+    "interruptedNearReply": false,
+    "hasPartialText": false,
+    "hasGoodReply": true,
+    "threadTail": "First prompt: please reply with the saved baseline.\n\nG\nJust now\n\nBASELINE_SAVED_REPLY_222821\n\nProofAssistant\nJust now\n\nSecond prompt: stream partial answer then hit persistence failure.\n\nG\nJust now"
+  },
+  "gatewayHistory": {
+    "roles": [
+      "user",
+      "assistant",
+      "user"
+    ],
+    "hasPartialReply": false,
+    "count": 3
+  },
+  "legacyUpgrade": {
+    "ok": true,
+    "restoredText": "LEGACY_SAVED_REPLY_222821",
+    "recaps": []
+  },
+  "passed": true
+}
