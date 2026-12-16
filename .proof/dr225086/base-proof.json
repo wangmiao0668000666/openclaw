@@ -1,0 +1,46 @@
+{
+  "expectMode": "base",
+  "gatewayPid": 19,
+  "requestCount": 0,
+  "requestDiagnostics": [],
+  "turn": {
+    "ok": false,
+    "hasReply": false,
+    "assemblyError": true,
+    "waitedStatus": "error",
+    "error": "{\"runId\":\"822104ac-5905-4ac0-b140-f4461ef9e6e3\",\"status\":\"error\",\"startedAt\":1797444568469,\"endedAt\":1797444569402,\"error\":\"Gateway tool policy requires deep_research to declare a top-level string action field.\"}\n{\"sessionKey\":\"agent:main:proof-dr225086\",\"sessionId\":\"e285aef8-86d5-470e-a90b-5ede1f61f063\",\"messages\":[],\"hasMore\":false,\"totalMessages\":0,\"pendingInputs\":{\"items\":[{\"id\":\"66b979c9-6be7-47c6-857b-c653318da8e7\",\"acceptedAt\":1797444567715,\"state\":\"cancelled\",\"message\":{\"role\":\"user\",\"content\":\"Which SSD form factor does the Raspberry Pi M.2 HAT+ Compact support? Answer briefly.\",\"timestamp\":1797444567715,\"__openclaw\":{\"senderIsOwner\":false,\"senderId\":\"gateway-owner\",\"senderIdentity\":{\"type\":\"profile\",\"id\":\"gateway-owner\"},\"senderProfileAvatarUrl\":\"/api/users/gateway-owner/avatar?v=1797444560461\",\"id\":\"pending:66b979c9-6be7-47c6-857b-c653318da8e7\"}},\"endCause\":\"failed\",\"runId\":\"822104ac-5905-4ac0-b140-f4461ef9e6e3\"}],\"total\":1,\"queuedCount\":0},\"defaults\":{\"modelProvider\":\"loopback\",\"model\":\"gpt-5.6-luna\",\"contextTokens\":128000,\"agentRuntime\":{\"id\":\"openclaw\",\"cloudPlacementSupported\":true,\"cloudPlacementExecutionMode\":\"worker-turn\",\"devicePlacement\":{\"requiredNodeCommands\":[],\"consumesWorkerSlot\":true},\"devicePlacementSupported\":true,\"source\":\"model\"},\"communication\":{\"send\":\"always\",\"receive\":\"always\"},\"modelSelectionTarget\":\"session\"},\"sessionInfo\":{\"key\":\"agent:main:proof-dr225086\",\"sessionModelRevision\":\"MQ-rE5pjQZo2xyVmAu0n2AlLgtUCZtaX8cIf8BO6KoY\",\"visibility\":\"s"
+  },
+  "realToolCall": {
+    "attempted": false,
+    "output": "",
+    "deniedByPolicy": false,
+    "turnOk": false
+  },
+  "realOmitted": {
+    "attempted": false,
+    "output": "",
+    "deniedByPolicy": false
+  },
+  "realMalformed": {
+    "attempted": false,
+    "output": "",
+    "invalidArgs": false
+  },
+  "permitted": {
+    "code": 1,
+    "message": "Error: Gateway tool policy requires deep_research to declare a top-level string action field.",
+    "deniedByPolicy": false
+  },
+  "omitted": {
+    "code": 1,
+    "message": "Error: Gateway tool policy requires deep_research to declare a top-level string action field.",
+    "deniedByPolicy": false
+  },
+  "malformed": {
+    "code": 1,
+    "message": "Error: Gateway tool policy requires deep_research to declare a top-level string action field.",
+    "rejected": false
+  },
+  "gatewayTail": "re a top-level string action field. bytes=208 conn=3d283f7d…6299 id=2:763f0313-f…50dc\n2026-12-16T18:09:34.636+00:00 [fetch-timeout] fetch timeout after 5000ms (elapsed 5001.799937ms) operation=fetchWithSsrFGuard url=https://clawhub.ai/v1/feeds/plugins\n2026-12-16T18:09:35.677+00:00 [gateway] startup phase: post-ready.startup-maintenance starting total=30807.5ms\n2026-12-16T18:09:35.679+00:00 [gateway] startup phase: startup.maintenance.plugin-registry starting total=30809.3ms\n2026-12-16T18:09:35.681+00:00 [gateway] startup phase: startup.maintenance.channels starting total=30812.0ms\n2026-12-16T18:09:35.682+00:00 [gateway] startup phase: startup.maintenance.sessions starting total=30813.2ms\n2026-12-16T18:09:35.689+00:00 [gateway] startup phase: startup.maintenance.pairing starting total=30819.5ms\n2026-12-16T18:09:35.702+00:00 [gateway] startup phase: startup.maintenance.sessions 18.7ms total=30831.9ms rssMb=1679.0 heapUsedMb=366.0 workers=22 workerHeapSamples=19/22 workerHeapMb=718.4 workerHeapSource=cached\n2026-12-16T18:09:35.706+00:00 [gateway] startup phase: startup.maintenance.channels 23.6ms total=30835.6ms rssMb=1679.0 heapUsedMb=366.3 workers=22 workerHeapSamples=19/22 workerHeapMb=718.4 workerHeapSource=cached\n2026-12-16T18:09:35.714+00:00 [gateway] startup phase: startup.maintenance.pairing 24.3ms total=30843.8ms rssMb=1679.0 heapUsedMb=366.4 workers=22 workerHeapSamples=19/22 workerHeapMb=718.4 workerHeapSource=cached\n2026-12-16T18:09:36.280+00:00 [ws] client connected conn=409c959a-c3fe-495d-9c2c-08e646c04d7d client=cli name=cli mode=cli role=operator auth=token version=2026.12.10 platform=linux build=legacy remote=127.0.0.1\n2026-12-16T18:09:36.342+00:00 [gateway] request handler failed: Error: Gateway tool policy requires deep_research to declare a top-level string action field.\n2026-12-16T18:09:36.344+00:00 [ws] ⇄ res ✗ tools.invoke 59ms errorCode=UNAVAILABLE errorMessage=Error: Gateway tool policy requires deep_research to declare a top-level string action field. bytes=208 conn=409c959a…4d7d id=2:e4979f8d-8…dd58\n2026-12-16T18:09:36.351+00:00 [gateway] startup phase: startup.maintenance.plugin-registry 671.8ms total=31481.1ms rssMb=1693.2 heapUsedMb=329.6 workers=22 workerHeapSamples=19/22 workerHeapMb=718.4 workerHeapSource=cached\n2026-12-16T18:09:36.352+00:00 [gateway] startup phase: post-ready.startup-maintenance 674.6ms total=31482.0ms rssMb=1693.2 heapUsedMb=329.7 workers=22 workerHeapSamples=19/22 workerHeapMb=718.4 workerHeapSource=cached\n",
+  "pass": true
+}

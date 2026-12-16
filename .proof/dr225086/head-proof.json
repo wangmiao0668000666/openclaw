@@ -1,0 +1,115 @@
+{
+  "expectMode": "head",
+  "gatewayPid": 19,
+  "requestCount": 7,
+  "requestDiagnostics": [
+    {
+      "toolOutputCount": 0,
+      "hasDeepResearch": false,
+      "toolNames": [
+        "dispatch_action",
+        "tool_describe",
+        "tool_search"
+      ]
+    },
+    {
+      "toolOutputCount": 0,
+      "hasDeepResearch": false,
+      "toolNames": [
+        "dispatch_action",
+        "tool_describe",
+        "tool_search"
+      ]
+    },
+    {
+      "toolOutputCount": 1,
+      "hasDeepResearch": false,
+      "toolNames": [
+        "dispatch_action",
+        "tool_describe",
+        "tool_search"
+      ]
+    },
+    {
+      "toolOutputCount": 0,
+      "hasDeepResearch": false,
+      "toolNames": [
+        "dispatch_action",
+        "tool_describe",
+        "tool_search"
+      ]
+    },
+    {
+      "toolOutputCount": 1,
+      "hasDeepResearch": false,
+      "toolNames": [
+        "dispatch_action",
+        "tool_describe",
+        "tool_search"
+      ]
+    },
+    {
+      "toolOutputCount": 0,
+      "hasDeepResearch": false,
+      "toolNames": [
+        "dispatch_action",
+        "tool_describe",
+        "tool_search"
+      ]
+    },
+    {
+      "toolOutputCount": 1,
+      "hasDeepResearch": false,
+      "toolNames": [
+        "dispatch_action",
+        "tool_describe",
+        "tool_search"
+      ]
+    }
+  ],
+  "turn": {
+    "ok": true,
+    "hasReply": true,
+    "assemblyError": false,
+    "waitedStatus": "ok",
+    "error": null
+  },
+  "realToolCall": {
+    "attempted": true,
+    "output": "{\"status\":\"error\",\"tool\":\"deep_research\",\"error\":\"Research job not found in this conversation generation.\"}",
+    "deniedByPolicy": false,
+    "invalidArgs": false,
+    "turnOk": true
+  },
+  "realOmitted": {
+    "attempted": true,
+    "output": "Validation failed for tool \"deep_research\":\n  - action: must be equal to one of the allowed values (\"start\", \"status\"). Start, inspect, resume or cancel evidence-backed research.",
+    "deniedByPolicy": true,
+    "invalidArgs": false,
+    "turnOk": true
+  },
+  "realMalformed": {
+    "attempted": true,
+    "output": "{\"status\":\"error\",\"tool\":\"deep_research\",\"error\":\"Invalid research data: must have required properties idempotencyKey, request; must have required properties jobId; must be equal to constant; must be equal to constant; must be equal to constant; must be equal to constant; must match a schema in anyOf; must be equal to constant\"}",
+    "deniedByPolicy": false,
+    "invalidArgs": true,
+    "turnOk": true
+  },
+  "permitted": {
+    "code": 0,
+    "message": "Session resources require an authenticated operator or an admitted agent run.",
+    "deniedByPolicy": false
+  },
+  "omitted": {
+    "code": 0,
+    "message": "Gateway tool policy denies deep_research action \"result\".",
+    "deniedByPolicy": true
+  },
+  "malformed": {
+    "code": 0,
+    "message": "tool execution failed",
+    "rejected": true
+  },
+  "gatewayTail": "e65472ae5cec9230a98732031048981a3749231d6286ff654e90764ad\"},{\"field\":\"spawnDepth\",\"before\":\"eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c\",\"after\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"field\":\"modelOverrideSource\",\"before\":\"eb...(truncated)\n2026-12-16T18:10:23.333+00:00 [ws] client connected conn=02a81cec-1752-4c9d-8933-ba828071a85e client=cli name=cli mode=cli role=operator auth=token version=2026.12.10 platform=linux build=legacy remote=127.0.0.1\n2026-12-16T18:10:23.970+00:00 [agent/embedded] tool-search: hydrated deferred directory tool deep_research\n2026-12-16T18:10:23.977+00:00 [tools] deep_research failed: Error: Invalid research data: must have required properties idempotencyKey, request; must have required properties jobId; must be equal to constant; must be equal to constant; must be equal to constant; must be equal to constant; must match a schema in anyOf; must be equal to constant\n2026-12-16T18:10:24.081+00:00 [agents/agent-command] [agent] run 0d2c1cc5-9e74-4ebb-81c1-a7207162573b ended with stopReason=stop\n2026-12-16T18:10:25.097+00:00 [ws] client connected conn=9feb8a97-f0a0-4769-9d98-37028c46131e client=cli name=cli mode=cli role=operator auth=token version=2026.12.10 platform=linux build=legacy remote=127.0.0.1\n2026-12-16T18:10:26.804+00:00 [ws] client connected conn=d4822528-8971-40b3-bcbf-e2092f45feaf client=cli name=cli mode=cli role=operator auth=token version=2026.12.10 platform=linux build=legacy remote=127.0.0.1\n2026-12-16T18:10:28.491+00:00 [ws] client connected conn=65db427a-67c4-4871-8ac3-7ee772f85534 client=cli name=cli mode=cli role=operator auth=token version=2026.12.10 platform=linux build=legacy remote=127.0.0.1\n2026-12-16T18:10:30.255+00:00 [ws] client connected conn=93d2f95c-8361-4a9b-8027-ace76ca82beb client=cli name=cli mode=cli role=operator auth=token version=2026.12.10 platform=linux build=legacy remote=127.0.0.1\n2026-12-16T18:10:31.941+00:00 [ws] client connected conn=3c44a782-2091-414f-98d4-9ee762ffebaa client=cli name=cli mode=cli role=operator auth=token version=2026.12.10 platform=linux build=legacy remote=127.0.0.1\n2026-12-16T18:10:31.978+00:00 [tools-invoke] tool execution failed: Error: Invalid research data: must have required properties idempotencyKey, request; must have required properties jobId; must be equal to constant; must be equal to constant; must be equal to constant; must be equal to constant; must match a schema in anyOf; must be equal to constant\n",
+  "pass": true
+}

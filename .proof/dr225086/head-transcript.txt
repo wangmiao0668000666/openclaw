@@ -1,0 +1,14 @@
+seq 5 user : "Which SSD form factor does the Raspberry Pi M.2 HAT+ Compact support? Answer briefly."
+seq 5 user : "Use the deep_research tool to check status of job proof-nonexistent-job, then say PROOF_DR_OK."
+seq 5 user : "Use the deep_research tool to fetch the result of job proof-nonexistent-job, then say PROOF_DR_OK."
+seq 5 user : "Use the deep_research tool to start research, then say PROOF_DR_OK."
+seq 8 assistant : [{"type":"text","text":"PROOF_DR_OK","textSignature":"{\"v\":1,\"id\":\"msg_fixture\"}"}]
+seq 8 assistant : [{"type":"toolCall","id":"call_dr|fc_dr","name":"deep_research","arguments":{"action":"status","jobId":"proof-nonexistent-job"}}]
+seq 8 assistant : [{"type":"toolCall","id":"call_dr|fc_dr","name":"deep_research","arguments":{"action":"result","jobId":"proof-nonexistent-job"}}]
+seq 8 assistant : [{"type":"toolCall","id":"call_dr|fc_dr","name":"deep_research","arguments":{"action":"start"}}]
+seq 9 toolResult : [{"type":"text","text":"{\"status\":\"error\",\"tool\":\"deep_research\",\"error\":\"Research job not found in this conversation generation.\"}"}]
+seq 9 toolResult : [{"type":"text","text":"Validation failed for tool \"deep_research\":\n  - action: must be equal to one of the allowed values (\"start\", \"status\"). Start, inspect, resume or cancel evidence-backed research."}]
+seq 9 toolResult : [{"type":"text","text":"{\"status\":\"error\",\"tool\":\"deep_research\",\"error\":\"Invalid research data: must have required properties idempotencyKey, request; must have required properties jobId; must be equal to constant; must be equal to constant; must be equal to constant; must be equal to co
+seq 11 assistant : [{"type":"text","text":"PROOF_DR_OK","textSignature":"{\"v\":1,\"id\":\"msg_fixture\"}"}]
+seq 11 assistant : [{"type":"text","text":"PROOF_DR_OK","textSignature":"{\"v\":1,\"id\":\"msg_fixture\"}"}]
+seq 11 assistant : [{"type":"text","text":"PROOF_DR_OK","textSignature":"{\"v\":1,\"id\":\"msg_fixture\"}"}]
