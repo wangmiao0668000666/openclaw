@@ -1,0 +1,267 @@
+{
+  "mode": "base",
+  "port": 37715,
+  "chatHistory": {
+    "sessionKey": "agent:main:proof-225852",
+    "sessionId": "proof-225852",
+    "messages": [
+      {
+        "role": "user",
+        "content": "First question?",
+        "timestamp": 1797502907805,
+        "__openclaw": {
+          "id": "120f3af4-ccee-4105-b8fe-278ea564571c",
+          "recordTimestampMs": 1797502907805,
+          "transcriptPosition": {
+            "source": "9uIaWZ2kebjunyp3N9yYVHhV_4oWQnarHQGhY--0qjU",
+            "rawSeq": 1
+          },
+          "seq": 1
+        }
+      },
+      {
+        "role": "assistant",
+        "provider": "openai",
+        "model": "gpt-6.3-astra",
+        "content": [
+          {
+            "type": "toolCall",
+            "id": "call-first",
+            "name": "message",
+            "arguments": {
+              "action": "send"
+            }
+          }
+        ],
+        "timestamp": 1797502908805,
+        "usage": {
+          "input": 1000,
+          "output": 10,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "cost": {
+            "total": 0
+          }
+        },
+        "__openclaw": {
+          "id": "82418fa2-29c4-4d23-af17-96cd0cc50ecf",
+          "recordTimestampMs": 1797502908805,
+          "transcriptPosition": {
+            "source": "9uIaWZ2kebjunyp3N9yYVHhV_4oWQnarHQGhY--0qjU",
+            "rawSeq": 2
+          },
+          "seq": 2
+        }
+      },
+      {
+        "role": "assistant",
+        "provider": "openclaw",
+        "model": "delivery-mirror",
+        "content": [
+          {
+            "type": "text",
+            "text": "First answer."
+          }
+        ],
+        "openclawDeliveryMirror": {
+          "kind": "message-tool-source-reply",
+          "final": true,
+          "toolCallId": "call-first"
+        },
+        "timestamp": 1797502909805,
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "cost": {
+            "total": 0
+          }
+        },
+        "__openclaw": {
+          "id": "10e84cd9-47e2-4e63-ad75-70bfbe515d58",
+          "recordTimestampMs": 1797502909805,
+          "transcriptPosition": {
+            "source": "9uIaWZ2kebjunyp3N9yYVHhV_4oWQnarHQGhY--0qjU",
+            "rawSeq": 3
+          },
+          "seq": 3
+        }
+      },
+      {
+        "role": "user",
+        "content": "Second question?",
+        "timestamp": 1797502910805,
+        "__openclaw": {
+          "id": "6e70e30f-725d-48c2-8d0a-f2e87a502c85",
+          "recordTimestampMs": 1797502910805,
+          "transcriptPosition": {
+            "source": "9uIaWZ2kebjunyp3N9yYVHhV_4oWQnarHQGhY--0qjU",
+            "rawSeq": 4
+          },
+          "seq": 4
+        }
+      },
+      {
+        "role": "assistant",
+        "provider": "openclaw",
+        "model": "automation-result",
+        "content": [
+          {
+            "type": "text",
+            "text": "Automation answer."
+          }
+        ],
+        "timestamp": 1797502911805,
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "cost": {
+            "total": 0
+          }
+        },
+        "__openclaw": {
+          "id": "290d6f45-a7d8-4df0-a0f1-8a702e5f030a",
+          "recordTimestampMs": 1797502911805,
+          "transcriptPosition": {
+            "source": "9uIaWZ2kebjunyp3N9yYVHhV_4oWQnarHQGhY--0qjU",
+            "rawSeq": 5
+          },
+          "seq": 5
+        }
+      }
+    ],
+    "activity": [
+      {
+        "messageId": "82418fa2-29c4-4d23-af17-96cd0cc50ecf",
+        "items": [
+          {
+            "itemId": "tool:call-first",
+            "toolCallId": "call-first",
+            "name": "message",
+            "kind": "tool",
+            "phase": "end",
+            "title": "Message",
+            "commandBearing": false,
+            "unpairedCall": true
+          }
+        ]
+      }
+    ],
+    "hasMore": false,
+    "totalMessages": 5,
+    "pendingInputs": {
+      "items": [],
+      "total": 0,
+      "queuedCount": 0
+    },
+    "deltaCursor": "eyJhZ2VudElkIjoibWFpbiIsImdlbmVyYXRpb24iOiI4MzdlMmVhOTdiZjk0N2E4OWE5MDM4MGU3N2I1ZWZlMyIsImxhc3RTZXEiOjUsInNlc3Npb25JZCI6InByb29mLTIyNTg1MiIsInZlcnNpb24iOjF9",
+    "defaults": {
+      "modelProvider": "fixture",
+      "model": "echo",
+      "contextTokens": null,
+      "agentRuntime": {
+        "id": "auto",
+        "cloudPlacementSupported": false,
+        "devicePlacementSupported": false,
+        "source": "implicit"
+      },
+      "communication": {
+        "send": "always",
+        "receive": "always"
+      },
+      "modelSelectionTarget": "session"
+    },
+    "sessionInfo": {
+      "key": "agent:main:proof-225852",
+      "sessionModelRevision": "1-x2SyI-yeV30efOJC0N-781G5Arf5lI7jBR8ojhez0",
+      "visibility": "shared",
+      "effectiveCommunication": {
+        "send": "always",
+        "receive": "always"
+      },
+      "permissionModePending": false,
+      "kind": "direct",
+      "classification": "custom",
+      "agentId": "main",
+      "isMain": false,
+      "isDock": false,
+      "isBackground": false,
+      "hasMessages": true,
+      "updatedAt": 1797502912707,
+      "archived": false,
+      "pinned": false,
+      "sidebarRoot": false,
+      "unread": false,
+      "sessionId": "proof-225852",
+      "effectiveFastMode": false,
+      "effectiveFastModeSource": "default",
+      "fastAutoOnSeconds": 60,
+      "effectiveResponseUsage": "off",
+      "effectiveQueueMode": "steer",
+      "modelProvider": "fixture",
+      "model": "echo",
+      "modelDisplayName": "Echo",
+      "modelOverrideSource": null,
+      "runtimeSelectionLocked": false,
+      "agentRuntime": {
+        "id": "openclaw",
+        "cloudPlacementSupported": true,
+        "cloudPlacementExecutionMode": "worker-turn",
+        "devicePlacement": {
+          "requiredNodeCommands": [],
+          "consumesWorkerSlot": true
+        },
+        "devicePlacementSupported": true,
+        "source": "implicit"
+      },
+      "snapshotAt": 1797502940667,
+      "totalTokensFresh": false,
+      "activitySummary": {
+        "state": "unavailable",
+        "canEnsure": true
+      },
+      "hasBoard": false,
+      "titlePending": false,
+      "childOwnerSessionKeys": [],
+      "hiddenFromInvolvingMe": false,
+      "sharingRole": "owner",
+      "sendDisabledReason": null,
+      "workspaceReadDisabledReason": null,
+      "hasActiveRun": false,
+      "activeRunIds": [],
+      "activeLeafEntryId": "290d6f45-a7d8-4df0-a0f1-8a702e5f030a"
+    }
+  },
+  "models": {
+    "modelTexts": [
+      "delivery-mirror",
+      "automation-result"
+    ],
+    "detailCount": 2,
+    "detailTexts": [
+      "Dec 17, 2026, 10:21 AM UTCdelivery-mirror",
+      "Dec 17, 2026, 10:21 AM UTCautomation-result"
+    ],
+    "summaryCount": 2,
+    "metaCount": 4,
+    "footerCount": 4,
+    "ancestorHtml": "<div class=\"chat-group assistant chat-group--with-footer\" data-chat-row-key=\"group:assistant:msg:id:10e84cd9-47e2-4e63-ad75-70bfbe515d58:0\"><span data-avatar-state=\"none\" class=\"identity-avatar--agent chat-avatar assistant is-fallback\" role=\"img\" aria-label=\"ProofAssistant\"><span class=\"identity-avatar__fallback\"><svg class=\"identity-avatar__agent-face\" viewBox=\"0 0 32 32\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><circle cx=\"16\" cy=\"16\" r=\"16\" fill=\"hsl(48 58% 62%)\"></circle><g fill=\"hsl(48 55% 18%)\"><rect x=\"6.5\" y=\"9\" width=\"19\" height=\"9.5\" rx=\"4.75\"></rect><g fill=\"hsl(48 65% 90%)\"><rect x=\"10.5\" y=\"12\" width=\"2.5\" height=\"3.5\" rx=\"1.25\"></rect><rect x=\"19\" y=\"12\" width=\"2.5\" height=\"3.5\" rx=\"1.25\"></rect></g><!----><path d=\"M11 19q5 1.5 10 0c-.5 4.5-3 6-5 6s-4.5-1.5-5-6Z\"></path><path d=\"M13.5 23q2.5-2 5 0-2.5 2-5 0Z\" fill=\"hsl(48 65% 90%)\"></path><!----></g></svg></span><!----></span><div class=\"chat-group-messages\"><!----><!----><div class=\"chat-bubble chat-bubble--first\" data-message-id=\"msg:id:10e84cd9-47e2-4e63-ad75-70bfbe515d58:0\" data-entry-id=\"10e84cd9-47e2-4e63-ad75-70bfbe515d58\" data-message-text=\"First answer.\"><!----><div class=\"chat-text\" dir=\"ltr\"><!----><!----><!----><p>First answer.</p><!----><!---->\n<!----><!----><!----></div><!----><!----><!----></div><!----><!----></div><div class=\"chat-group-footer\"><!----><!----><div class=\"chat-group-footer__meta\"><!----><span class=\"chat-sender-name\">ProofAssistant</span><!----><openclaw-tooltip class=\"msg-meta\" style=\"display: contents;\"><button type=\"button\" class=\"msg-meta__summary\" aria-label=\"Message context for Thursday, December 17, 2026 at 10:21:49 AM UTC\" aria-describedby=\"openclaw-tooltip-23-description\"><time class=\"chat-group-timestamp\" aria-live=\"off\" datetime=\"2026-12-17T10:21:49.805Z\">Just now</time></button><!----><span slot=\"content\" class=\"msg-meta__details\"><span class=\"msg-meta__time\">Dec 17, 2026, 10:21 AM UTC</span><span class=\"msg-meta__model\">delivery-mirror</span></span><!---"
+  },
+  "modelTexts": [
+    "delivery-mirror",
+    "automation-result"
+  ],
+  "hasDeliveryMirrorModel": true,
+  "hasAutomationResultModel": true,
+  "hasRealModel": false,
+  "servedAssets": [
+    {
+      "src": "/assets/index-XNQj6bCN.js",
+      "byteIdentical": true,
+      "hasPredicate": false
+    }
+  ]
+}
