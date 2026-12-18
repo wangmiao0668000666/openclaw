@@ -1,0 +1,196 @@
+[test] starting test/vitest/vitest.unit-fast.config.ts
+[vitest] test runtime: Node 24.22.1
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.0.5 [39m[90m/work[39m
+
+[vitest-workers] local cache miss after 3442ms
+[vitest-workers] cache miss reason: record-unavailable
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js (48:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js:48:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m48 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js (6:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js:6:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m6 │[0m ''
+ [38;5;240m  │[0m ─┬  
+ [38;5;240m  │[0m  ╰── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js (11:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js:11:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m11 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js (9:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js:9:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m9 │[0m ''
+ [38;5;240m  │[0m ─┬  
+ [38;5;240m  │[0m  ╰── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+
+node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js (12:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js:12:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m12 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/infra/update-run-status-snapshot.ts is dynamically imported by src/state/openclaw-state-read.worker.ts but also statically imported by src/state/openclaw-state-read.worker.ts, dynamic import will not move module into another chunk.
+
+[vitest-workers] prepared 0f1a5f8b8c4e in 94607ms (21312 inputs, 27205 outputs)
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI model overrides[2m > [22mkeeps a blank override undefined absent[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI model overrides[2m > [22mkeeps a blank override "" absent[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI model overrides[2m > [22mkeeps a blank override " \t" absent[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI model overrides[2m > [22mrejects incomplete override "model"[32m 1[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI model overrides[2m > [22mrejects incomplete override "/model"[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI model overrides[2m > [22mrejects incomplete override "provider/"[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI model overrides[2m > [22mpreserves model paths and segment whitespace after trimming the override[32m 1[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI provider agent selection[2m > [22mkeeps a configured explicit agent[32m 1[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI provider agent selection[2m > [22mrejects the unrepresentable --agent "客服" instead of inspecting main[32m 1[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI provider agent selection[2m > [22mrejects the unrepresentable --agent "---" instead of inspecting main[32m 1[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI provider agent selection[2m > [22mrejects the unrepresentable --agent "🚀" instead of inspecting main[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI provider agent selection[2m > [22mstill reports an unknown but representable agent id[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI provider agent selection[2m > [22mfalls back to the ambient owner when no agent is requested[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mkeeps omitted optional values absent and parses valid values[32m 1[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mrejects invalid --limit ""[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mrejects invalid --limit "  "[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mrejects invalid --limit "abc"[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mrejects invalid --limit 0[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mrejects invalid --limit 1.5[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mrejects invalid --timeout-ms value ""[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mrejects invalid --timeout-ms value "  "[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-fast [49m[39m src/cli/capability-cli/shared.test.ts[2m > [22mcapability CLI numeric option parsing[2m > [22mrejects invalid --timeout-ms value "1000ms"[32m 0[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m22 passed[39m[22m[90m (22)[39m
+[2m   Start at [22m 16:27:16
+[2m   Duration [22m 125.33s[2m (transform 96%, import 3%)[22m
+
+[test] starting test/vitest/vitest.cli.config.ts
+[vitest] test runtime: Node 24.22.1
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.0.5 [39m[90m/work[39m
+
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mpreserves plugin failure identity except Commander-coded failures: ExitError: already reported[32m 136[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mpreserves plugin failure identity except Commander-coded failures: Error: action failed[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mpreserves plugin failure identity except Commander-coded failures: Error: invalid limit[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps connection diagnostics out of normal output (sent=false)[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps connection diagnostics out of normal output (sent=true)[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mpreserves the typed schema refusal when a runner migration fails before Doctor starts[32m 27[2mms[22m[39m
+[90mstderr[2m | unknown test
+[22m[39m[sqlite-test-lifecycle] src/cli/failure-output.test.ts: retiring openclaw.agentDatabaseReaders
+
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mshows provider-authored recovery copy while retaining diagnostics for debug[32m 12[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps other failures on the existing CLI path: FailoverError: original failure[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps other failures on the existing CLI path: Error: original failure[32m 10[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22muses the canonical typed envelope and redacts the message[32m 9[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps nested causes behind the debug gate[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mprints the redacted service startup reason without debug: gateway[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mprints the redacted service startup reason without debug: gateway run[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mprints the redacted service startup reason without debug: gateway start[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mprints the redacted service startup reason without debug: daemon start[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mprints the redacted service startup reason without debug: node run[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mshows Gateway refusal reasons: Error[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mshows Gateway refusal reasons: GatewayClientRequestError[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22memits expected guidance only when not already written even with debug output[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps actionable refusal details without leaking diagnostics: StateDatabaseAccessError: waiting for a schema lock[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps actionable refusal details without leaking diagnostics: StateDatabaseAccessError: offline maintenance; retry when it finishes.[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps actionable refusal details without leaking diagnostics: StateDatabaseMaintenanceScopeError: Internal state ownership error at /fixture/state.sqlite: this process holds maintenance ownership without an active schema lease or maintenance scope. Retry the command; if it persists, report this error.[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps actionable refusal details without leaking diagnostics: InvalidConfigError: Invalid config at /custom/openclaw.json:
+- gateway.port: Expected a number[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mkeeps actionable refusal details without leaking diagnostics: Error: Config could not be read at /c:
+[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mroutes missing gateway credentials through the expected-condition predicate without crash framing[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mgates root stack details across the child terminator (child=false)[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/failure-output.test.ts[2m > [22mgates root stack details across the child terminator (child=true)[32m 3[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m27 passed[39m[22m[90m (27)[39m
+[2m   Start at [22m 16:29:23
+[2m   Duration [22m 9.96s[2m (transform 68%, worker 22%, import 4%, setup 3%, tests 3%)[22m
+
+[test] starting test/vitest/vitest.commands.config.ts
+[vitest] test runtime: Node 24.22.1
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.0.5 [39m[90m/work[39m
+
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22muses the named system agent for agent-scoped usage credentials[33m 13154[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner undefined[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner ghost[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner 客服[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner ---[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner    [32m 4[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mshares the usage deadline and merges available Codex windows (undefined)[33m 844[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mshares the usage deadline and merges available Codex windows (9)[33m 478[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mdoes not add synthetic usage for API-backed openclaw routes[33m 423[2mms[22m[39m
+[90mstderr[2m | unknown test
+[22m[39m[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.databaseProcessRole
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateDatabaseLifecycle
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.agentDatabaseReaders
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.sqliteWalCheckpointListeners
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateSnapshotOwners
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.agentDatabaseLifecycle
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.agentDatabaseBorrowers
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateDomainPublication.personal-model-credentials
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateDomainPublication.auth-profile-credentials
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateDomainPublication.plugin-state
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.pluginStatePublication
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.pluginStateNamespaceOwner
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.devicePairingPublications
+
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mdoes not add synthetic usage for API-backed codex routes[33m 424[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mresolves usage auth from an explicitly selected agent[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mdoes not call an unreachable gateway (snapshot=false)[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mdoes not call an unreachable gateway (snapshot=true)[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mpasses gateway call overrides through the safe health path[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrequests the typed exporter stability projection[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mpreserves failed gateway diagnostics as a typed result[32m 14[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mresolves the shared runtime snapshot with security audit and runtime details[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mkeeps failed deep health probes visible in nonthrowing status snapshots[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mshares the readiness deadline with deep health and skips heartbeat when it expires[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22maborts a pending gateway read without swallowing the interrupt (0)[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22maborts a pending gateway read without swallowing the interrupt (1)[32m 4[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m21 passed[39m[22m[90m (21)[39m
+[2m   Start at [22m 16:29:34
+[2m   Duration [22m 32.68s[2m (tests 48%, transform 38%, worker 6%, import 5%, setup 1%)[22m
+
+[vitest-workers] verifying completed generation before cleanup
+Error: ENOSPC: no space left on device, write
+    at async write (node:internal/fs/promises:1451:8)
+    at async writeFileHandle (node:internal/fs/promises:1153:7)
+    at async retainVitestWorkerArtifacts (/work/scripts/lib/vitest-worker-cache.mts:320:5)
+    at async <anonymous> (/work/scripts/lib/vitest-worker-run.mts:302:21)
+    at async Promise.allSettled (index 0)
+    at async <anonymous> (/work/scripts/lib/vitest-worker-run.mts:282:34)
+    at async runTestProjects (/work/scripts/test-projects-run.mts:698:7)
+    at async runVitestCli (/work/scripts/lib/vitest-process.mts:160:5)
+    at async runVitestEntry (file:///work/scripts/lib/vitest-cli-bootstrap.mts:14:5)
+    at async file:///work/scripts/run-vitest-child.mts:3:1 {
+  errno: -28,
+  code: 'ENOSPC',
+  syscall: 'write'
+}
+[test] failed 3 Vitest shards in 178.77s
+[test] FAILED (exit 2)

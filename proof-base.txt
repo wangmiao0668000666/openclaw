@@ -1,0 +1,35 @@
+=== Proof mode: base ===
+Build info: {
+  "version": "2026.12.14",
+  "commit": null,
+  "builtAt": "2026-12-18T16:19:50.694Z",
+  "modelCatalogUpdatedAt": "2026-12-18T16:19:50.694Z",
+  "buildId": "2026.12.14-2026-12-18T16-19-50.694Z"
+}
+$ openclaw status --usage --agent 客服  [exit 0]
+Upgrade the Node.js runtime to the recommended security patch level. Compatible older Node remains usable.
+OpenClaw status
+
+Overview
+┌───────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────┐
+│ Item                          │ Value                                                                                │
+├────────────────────────
+$ openclaw infer model auth logout --provider openai --agent 客服 --json  [exit 0]
+{
+  "provider": "openai",
+  "removedProfiles": []
+}
+$ openclaw status --usage --agent ---  [exit 0]
+Upgrade the Node.js runtime to the recommended security patch level. Compatible older Node remains usable.
+OpenClaw status
+
+Overview
+┌───────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────┐
+│ Item                          │ Value                                                                                │
+├────────────────────────
+$ openclaw infer model auth logout --provider openai --agent --- --json  [exit 0]
+{
+  "provider": "openai",
+  "removedProfiles": []
+}
+ALL_BASE_ASSERTIONS_PASSED

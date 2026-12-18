@@ -1,0 +1,264 @@
+=== Proof mode: head ===
+Build info: {
+  "version": "2026.12.14",
+  "commit": null,
+  "builtAt": "2026-12-18T16:04:26.900Z",
+  "modelCatalogUpdatedAt": "2026-12-18T16:04:26.900Z",
+  "buildId": "2026.12.14-2026-12-18T16-04-26.900Z"
+}
+Before: {
+  beforeMain: [
+    { id: 'openai:main-fixture', type: 'api_key', provider: 'openai' }
+  ],
+  beforeSupport: [
+    {
+      id: 'openai:support-fixture',
+      type: 'api_key',
+      provider: 'openai'
+    }
+  ]
+}
+After control logout: { finalSupport: [] }
+
+--- Terminal transcript (redacted) ---
+$ openclaw models auth paste-api-key --provider openai --agent main --profile-id openai:main-fixture  [exit 0]
+Updated config: /proof/run-head/openclaw.json
+  Backup: /proof/run-head/openclaw.json.bak
+Auth profile: openai:main-fixture (openai/api_key)
+
+$ openclaw models auth paste-api-key --provider openai --agent support --profile-id openai:support-fixture  [exit 0]
+Updated config: /proof/run-head/openclaw.json
+  Backup: /proof/run-head/openclaw.json.bak
+Auth profile: openai:support-fixture (openai/api_key)
+
+$ openclaw status --usage --agent 客服  [exit 1]
+Upgrade the Node.js runtime to the recommended security patch level. Compatible older Node remains usable.
+
+$ openclaw status --usage --agent ---  [exit 1]
+Upgrade the Node.js runtime to the recommended security patch level. Compatible older Node remains usable.
+
+$ openclaw status --usage --agent    [exit 1]
+--agent must not be blank
+
+$ openclaw status --usage --agent main --json  [exit 0]
+{
+  "runtimeVersion": "2026.12.14",
+  "hostDesktop": {
+    "enabled": false,
+    "state": "disabled",
+    "port": 5900
+  },
+  "heartbeat": {
+    "defaultAgentId": "main",
+    "agents": [
+      {
+        "agentId": "main",
+        "enabled": false,
+        "every": "disabled",
+        "everyMs": null,
+        "waitingForRoute": false
+      },
+      {
+        "agentId": "support",
+        "enabled": false,
+        "every": "disabled",
+        "everyMs": null,
+        "waitingForRoute": false
+      }
+    ]
+  },
+  "channelSummary": [],
+  "queuedSystemEvents": [],
+  "degradedSecretOwners": [],
+  "d
+
+$ openclaw infer model providers --agent 客服 --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Invalid --agent id. Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw infer model providers --agent --- --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Invalid --agent id. Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw infer model providers --agent 🚀 --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Invalid --agent id. Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw infer model providers --agent ghost --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Unknown agent id \"ghost\". Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw infer model auth logout --provider openai --agent 客服 --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Invalid --agent id. Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw infer model auth logout --provider openai --agent --- --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Invalid --agent id. Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw infer model providers --agent main --json  [exit 0]
+[
+  {
+    "provider": "abliteration",
+    "count": 4,
+    "defaults": [
+      "abliterated-model",
+      "abliterated-model-large",
+      "abliterated-model-large-flash"
+    ],
+    "available": true,
+    "configured": false,
+    "selected": false
+  },
+  {
+    "provider": "celeris",
+    "count": 1,
+    "defaults": [
+      "celeris-1.1-decision"
+    ],
+    "available": true,
+    "configured": false,
+    "selected": false
+  },
+  {
+    "provider": "fastino",
+    "count": 1,
+    "defaults": [
+      "fastino/GLiDE"
+    ],
+    "available": true,
+    "configured": false,
+    "selected": false
+  },
+  {
+
+$ openclaw infer model providers --agent support --json  [exit 0]
+[
+  {
+    "provider": "abliteration",
+    "count": 4,
+    "defaults": [
+      "abliterated-model",
+      "abliterated-model-large",
+      "abliterated-model-large-flash"
+    ],
+    "available": true,
+    "configured": false,
+    "selected": false
+  },
+  {
+    "provider": "celeris",
+    "count": 1,
+    "defaults": [
+      "celeris-1.1-decision"
+    ],
+    "available": true,
+    "configured": false,
+    "selected": false
+  },
+  {
+    "provider": "fastino",
+    "count": 1,
+    "defaults": [
+      "fastino/GLiDE"
+    ],
+    "available": true,
+    "configured": false,
+    "selected": false
+  },
+  {
+
+$ openclaw infer model auth status --agent main --json  [exit 0]
+{
+  "configPath": "/proof/run-head/openclaw.json",
+  "agentId": "main",
+  "agentDir": "/proof/run-head/state/agents/main/agent",
+  "defaultModel": null,
+  "resolvedDefault": null,
+  "fallbacks": [],
+  "imageModel": null,
+  "imageFallbacks": [],
+  "utilityModel": {
+    "ref": null,
+    "source": "none"
+  },
+  "utilityFallbacks": [],
+  "modelConfig": {
+    "defaultSource": "defaults",
+    "fallbacksSource": "defaults"
+  },
+  "aliases": {},
+  "allowed": [],
+  "auth": {
+    "storePath": "/proof/run-head/state/state/openclaw.sqlite",
+    "shellEnvFallback": {
+      "enabled": false,
+      "appliedK
+
+$ openclaw infer model auth status --agent support --json  [exit 0]
+{
+  "configPath": "/proof/run-head/openclaw.json",
+  "agentId": "support",
+  "agentDir": "/proof/run-head/state/agents/support/agent",
+  "defaultModel": null,
+  "resolvedDefault": null,
+  "fallbacks": [],
+  "imageModel": null,
+  "imageFallbacks": [],
+  "utilityModel": {
+    "ref": null,
+    "source": "none"
+  },
+  "utilityFallbacks": [],
+  "modelConfig": {
+    "defaultSource": "defaults",
+    "fallbacksSource": "defaults"
+  },
+  "aliases": {},
+  "allowed": [],
+  "auth": {
+    "storePath": "/proof/run-head/state/agents/support/agent/openclaw-agent.sqlite",
+    "shellEnvFallback": {
+      "enabl
+
+$ openclaw infer model auth logout --provider openai --agent support --json  [exit 0]
+{
+  "provider": "openai",
+  "removedProfiles": [
+    "openai:support-fixture",
+    "openai:main-fixture"
+  ],
+  "warning": "Credentials were removed, but the Gateway has not confirmed applying the change. Run `openclaw gateway restart` to apply it."
+}
+
+ALL_HEAD_ASSERTIONS_PASSED

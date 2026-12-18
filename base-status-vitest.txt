@@ -1,0 +1,137 @@
+[test] starting test/vitest/vitest.commands.config.ts
+[vitest] test runtime: Node 24.22.1
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.0.5 [39m[90m/work[39m
+
+[vitest-workers] local cache miss after 7546ms
+[vitest-workers] cache miss reason: environment-signature
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js (48:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js:48:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m48 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js (11:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js:11:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m11 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js (6:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js:6:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m6 │[0m ''
+ [38;5;240m  │[0m ─┬  
+ [38;5;240m  │[0m  ╰── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+
+node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js (12:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js:12:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m12 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js (9:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js:9:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m9 │[0m ''
+ [38;5;240m  │[0m ─┬  
+ [38;5;240m  │[0m  ╰── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/infra/update-run-status-snapshot.ts is dynamically imported by src/state/openclaw-state-read.worker.ts but also statically imported by src/state/openclaw-state-read.worker.ts, dynamic import will not move module into another chunk.
+
+[vitest-workers] prepared 6e84cce67546 in 100246ms (21312 inputs, 27205 outputs)
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22muses the named system agent for agent-scoped usage credentials[33m 12899[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner undefined[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner ghost[32m 5[2mms[22m[39m
+ [31m×[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner 客服[32m 10[2mms[22m[39m
+[31m   → expected { providers: [] } to be an instance of Error[39m
+ [31m×[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner ---[32m 5[2mms[22m[39m
+[31m   → expected { providers: [] } to be an instance of Error[39m
+ [31m×[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner    [32m 5[2mms[22m[39m
+[31m   → expected Error: --agent must not be blank to be an instance of ExpectedCliError[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mshares the usage deadline and merges available Codex windows (undefined)[33m 721[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mshares the usage deadline and merges available Codex windows (9)[33m 492[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mdoes not add synthetic usage for API-backed openclaw routes[33m 438[2mms[22m[39m
+[90mstderr[2m | unknown test
+[22m[39m[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.databaseProcessRole
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateDatabaseLifecycle
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.agentDatabaseReaders
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.sqliteWalCheckpointListeners
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateSnapshotOwners
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.agentDatabaseLifecycle
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.agentDatabaseBorrowers
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateDomainPublication.personal-model-credentials
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateDomainPublication.auth-profile-credentials
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.stateDomainPublication.plugin-state
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.pluginStatePublication
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.pluginStateNamespaceOwner
+[sqlite-test-lifecycle] src/commands/status-runtime-shared.test.ts: retiring openclaw.devicePairingPublications
+
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mdoes not add synthetic usage for API-backed codex routes[33m 446[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mresolves usage auth from an explicitly selected agent[32m 9[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mdoes not call an unreachable gateway (snapshot=false)[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mdoes not call an unreachable gateway (snapshot=true)[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mpasses gateway call overrides through the safe health path[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrequests the typed exporter stability projection[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mpreserves failed gateway diagnostics as a typed result[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mresolves the shared runtime snapshot with security audit and runtime details[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mkeeps failed deep health probes visible in nonthrowing status snapshots[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mshares the readiness deadline with deep health and skips heartbeat when it expires[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22maborts a pending gateway read without swallowing the interrupt (0)[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22maborts a pending gateway read without swallowing the interrupt (1)[32m 4[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 3 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner 客服
+[41m[1m FAIL [22m[49m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner ---
+[31m[1mAssertionError[22m: expected { providers: [] } to be an instance of Error[39m
+[36m [2m❯[22m src/commands/status-runtime-shared.test.ts:[2m171:21[22m[39m
+    [90m169|[39m       agentId,
+    [90m170|[39m     }).catch((cause: unknown) => cause);
+    [90m171|[39m     expect(failure).toBeInstanceOf(Error);
+    [90m   |[39m                     [31m^[39m
+    [90m172|[39m     expect((failure as Error).message).toContain(error);
+    [90m173|[39m     if (typeof agentId === "string" && agentId.trim() !== "ghost") {
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[42m commands [49m[39m src/commands/status-runtime-shared.test.ts[2m > [22mstatus-runtime-shared[2m > [22mrejects ambiguous or unknown explicit usage owner    
+[31m[1mAssertionError[22m: expected Error: --agent must not be blank to be an instance of ExpectedCliError[39m
+[36m [2m❯[22m src/commands/status-runtime-shared.test.ts:[2m178:23[22m[39m
+    [90m176|[39m           ? "--agent must not be blank"
+    [90m177|[39m           : "Invalid --agent id. Run openclaw agents list to see confi…
+    [90m178|[39m       expect(failure).toBeInstanceOf(ExpectedCliError);
+    [90m   |[39m                       [31m^[39m
+    [90m179|[39m       expect(
+    [90m180|[39m         formatCliFailureLines({
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m18 passed[39m[22m[90m (21)[39m
+[2m   Start at [22m 16:30:33
+[2m   Duration [22m 134.48s[2m (transform 86%, tests 11%, worker 1%, import 1%)[22m
+
+[vitest-workers] verifying completed generation before cleanup
+[vitest-workers] retained completed compiler outputs for reuse
+[test] failed 1 Vitest shard in 142.61s
+[test] FAILED (exit 1)
