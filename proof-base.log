@@ -1,0 +1,14 @@
+=== Exec-policy proof mode: base ===
+Build info: {
+  "version": "2026.12.14",
+  "commit": null,
+  "builtAt": "2026-12-18T17:22:46.628Z",
+  "modelCatalogUpdatedAt": "2026-12-18T17:22:46.628Z",
+  "buildId": "2026.12.14-2026-12-18T17-22-46.628Z"
+}
+$ openclaw exec-policy show --agent 客服 --json  [exit 0]
+{"agentId":"main","profiles":[{"profile":"messaging","source":"agents.entries.main.tools.profile","active":true}],"exec":{"id":"exec","status":"excluded","reasons":[{"kind":"profile","label":"messaging profile","source":"agents.entries.main.tools.profile","profile":"messaging"}],"alsoAllowPath":"agents.entries.main.tools.alsoAllow"}}
+$ openclaw exec-policy show --agent --- --json  [exit 0]
+{"agentId":"main","profiles":[{"profile":"messaging","source":"agents.entries.main.tools.profile","active":true}],"exec":{"id":"exec","status":"excluded","reasons":[{"kind":"profile","label":"messaging profile","source":"agents.entries.main.tools.profile","profile":"messaging"}],"alsoAllowPath":"agents.entries.main.tools.alsoAllow"}}
+ALL_BASE_ASSERTIONS_PASSED
+PROOF_BASE_EXIT=0

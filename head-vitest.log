@@ -1,0 +1,118 @@
+[openclaw] Staging pinned Bun fork openclaw-v1.4.5-20261204-d55c6cad7d-webkit-3357f9d63e (one-time download)…
+[openclaw] Bun fork unavailable (could not stage the pinned fork: Command failed: /bin/bash /data/pr227240/head/scripts/stage-openclaw-bun.sh /root/.cache/openclaw/bun/openclaw-v1.4.5-20261204-d55c6cad7d-webkit-3357f9d63e/linux-x64/.stage-IFWUsJ linux x64); using Node. Set OPENCLAW_VITEST_RUNTIME=node to silence.
+[vitest] test runtime: Node 24.22.1
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.0.5 [39m[90m/data/pr227240/head[39m
+
+[vitest-workers] local cache miss after 4164ms
+[vitest-workers] cache miss reason: record-unavailable
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js (48:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/resolve-evaluate-options.js:48:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m48 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js (6:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-create.js:6:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m6 │[0m ''
+ [38;5;240m  │[0m ─┬  
+ [38;5;240m  │[0m  ╰── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+
+node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js (11:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/@mdx-js+mdx@3.1.1_supports-color@10.2.2/node_modules/@mdx-js/mdx/lib/util/estree-util-is-declaration.js:11:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m11 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js (12:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js" may not be preserved when bundling.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/comment.js:12:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m12 │[0m ''
+ [38;5;240m   │[0m ─┬  
+ [38;5;240m   │[0m  ╰── module level directive may not be preserved
+ [38;5;240m   │[0m 
+ [38;5;240m   │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m────╯[0m
+
+node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js (9:0) [33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "" in "node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/.pnpm/hast-util-to-estree@3.1.3_supports-color@10.2.2/node_modules/hast-util-to-estree/lib/handlers/text.js:9:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m9 │[0m ''
+ [38;5;240m  │[0m ─┬  
+ [38;5;240m  │[0m  ╰── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/infra/update-run-status-snapshot.ts is dynamically imported by src/state/openclaw-state-read.worker.ts but also statically imported by src/state/openclaw-state-read.worker.ts, dynamic import will not move module into another chunk.
+
+[vitest-workers] prepared 560a02c43f17 in 100790ms (21309 inputs, 27174 outputs)
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mexplains offline tool policy when the agent profile excludes terminal tools[32m 89[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mkeeps only known local findings when main preview fails[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mkeeps only known local findings when remote preview fails[32m 6[2mms[22m[39m
+ ✓  cli  src/cli/exec-policy-cli.test.ts > exec-policy CLI > inspects a qualified session without local agents through the target Gateway 5ms
+ ✓  cli  src/cli/exec-policy-cli.test.ts > exec-policy CLI > inspects a shared session with multiple local agents through the target Gateway 6ms
+ ✓  cli  src/cli/exec-policy-cli.test.ts > exec-policy CLI > rejects a different session agent's preview and prints none after Ctrl+C 17ms
+ ✓  cli  src/cli/exec-policy-cli.test.ts > exec-policy CLI > explains explicit session denials from a legacy preview 7ms
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mdoes not turn PREVIEW preview omissions into execution claims or permission recipes[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mdoes not turn PARTIAL preview omissions into execution claims or permission recipes[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mkeeps compact approval facts in an untargeted { main: [Object], work: [Object] } report[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mkeeps compact approval facts in an untargeted {} report[32m 28[2mms[22m[39m
+ ✓  cli  src/cli/exec-policy-cli.test.ts > exec-policy CLI > rejects mismatched explicit agent and session targets 12ms
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mrejects the unrepresentable --agent "客服" instead of reporting main's terminal access[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mrejects the unrepresentable --agent "---" instead of reporting main's terminal access[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mrejects the unrepresentable --agent "🚀" instead of reporting main's terminal access[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mrenders an unstored fresh-install policy as defaults instead of missing[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22msynchronizes config and approvals with [ 'preset', 'yolo' ][32m 16[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22msynchronizes config and approvals with [ 'set', '--host', 'gateway', …(6) ][32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["set","--ask","on-miss"][32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["set","--security","allowlist"][32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["set","--security","allowlist","--ask","on-miss"][32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["preset","cautious"][32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["set","--ask","off"][32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["set","--ask","always"][32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["set","--ask","always"][32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["set","--security","deny"][32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves auto only for unchanged policy: ["set","--security","full"][32m 4[2mms[22m[39m
+[90mstderr[2m | unknown test
+[22m[39m[sqlite-test-lifecycle] src/cli/exec-policy-cli.test.ts: retiring openclaw.stateDatabaseLifecycle
+[sqlite-test-lifecycle] src/cli/exec-policy-cli.test.ts: retiring openclaw.agentDatabaseReaders
+[sqlite-test-lifecycle] src/cli/exec-policy-cli.test.ts: retiring openclaw.databaseProcessRole
+[sqlite-test-lifecycle] src/cli/exec-policy-cli.test.ts: retiring openclaw.sqliteWalCheckpointListeners
+[sqlite-test-lifecycle] src/cli/exec-policy-cli.test.ts: retiring openclaw.stateSnapshotOwners
+[sqlite-test-lifecycle] src/cli/exec-policy-cli.test.ts: retiring openclaw.stateDomainPublication.exec-approvals
+[sqlite-test-lifecycle] src/cli/exec-policy-cli.test.ts: retiring openclaw.stateDomainPublication.personal-model-credentials
+[sqlite-test-lifecycle] src/cli/exec-policy-cli.test.ts: retiring openclaw.stateDomainPublication.auth-profile-credentials
+
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22msanitizes terminal control content before rendering the text table[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mreports invalid input once and exits once[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mdelegates JSON failure for ["show","--agent",""] to the root handler[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mdelegates JSON failure for ["preset","bogus\u001b[2J\nforged\u0007"] to the root handler[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mdelegates JSON failure for ["set"] to the root handler[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mpreserves expected JSON failure identity and recovery guidance after rollback[32m 8[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mrejects a node host from configuration without writing[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mrebases rollback over a newer approvals… when the config write fails[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mnever loosens a same-valued concurrent … when the config write fails[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mclears an applied default that was orig… when the config write fails[32m 5[2mms[22m[39m
+ [32m✓[39m [30m[45m cli [49m[39m src/cli/exec-policy-cli.test.ts[2m > [22mexec-policy CLI[2m > [22mreports a field-level rollback persiste… when the config write fails[32m 5[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m38 passed[39m[22m[90m (38)[39m
+[2m   Start at [22m 17:15:26
+[2m   Duration [22m 125.71s[2m (transform 96%, import 2%, worker 2%)[22m
+
+[vitest-workers] verifying completed generation before cleanup
+[vitest-workers] retained completed compiler outputs for reuse
+VITEST_HEAD_EXIT=0

@@ -1,0 +1,5 @@
+[openclaw] Staging pinned Bun fork openclaw-v1.4.5-20261204-d55c6cad7d-webkit-3357f9d63e (one-time download)…
+[openclaw] could not stage the pinned fork: Command failed: /bin/bash /data/pr227240/head/scripts/stage-openclaw-bun.sh /root/.cache/openclaw/bun/openclaw-v1.4.5-20261204-d55c6cad7d-webkit-3357f9d63e/linux-x64/.stage-3k9x6w linux x64; using oxlint.
+Found 0 warnings and 0 errors.
+Finished in 31.1s on 2 files with 292 rules using 1 threads.
+OXLINT_HEAD_EXIT=0

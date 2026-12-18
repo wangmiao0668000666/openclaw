@@ -1,0 +1,107 @@
+=== Exec-policy proof mode: head ===
+Build info: {
+  "version": "2026.12.14",
+  "commit": null,
+  "builtAt": "2026-12-18T17:13:05.673Z",
+  "modelCatalogUpdatedAt": "2026-12-18T17:13:05.673Z",
+  "buildId": "2026.12.14-2026-12-18T17-13-05.673Z"
+}
+
+--- Terminal transcript (redacted) ---
+$ openclaw exec-policy show --agent 客服 --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Invalid --agent id. Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw exec-policy show --agent 客服  [exit 1]
+Invalid --agent id. Run openclaw agents list to see configured agents.
+
+$ openclaw exec-policy show --agent --- --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Invalid --agent id. Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw exec-policy show --agent ---  [exit 1]
+Invalid --agent id. Run openclaw agents list to see configured agents.
+
+$ openclaw exec-policy show --agent 🚀 --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "Invalid --agent id. Run openclaw agents list to see configured agents."
+  }
+}
+
+$ openclaw exec-policy show --agent 🚀  [exit 1]
+Invalid --agent id. Run openclaw agents list to see configured agents.
+
+$ openclaw exec-policy show --agent   --json  [exit 1]
+{
+  "ok": false,
+  "error": {
+    "type": "cli_error",
+    "message": "--agent must not be blank."
+  }
+}
+
+$ openclaw exec-policy show --agent main --json  [exit 0]
+{"configPath":"/data/pr227240/run-head/openclaw.json","approvalsPath":"/data/pr227240/run-head/state/state/openclaw.sqlite#exec_approvals_config","approvalsExists":false,"effectivePolicy":{"note":"Effective exec policy is the host approvals policy intersected with requested tools.exec policy. Per-session /exec overrides are not included; run /exec in the relevant session to inspect its current defaults.","scopes":[{"scopeLabel":"tools.exec","configPath":"tools.exec","host":{"requested":"auto","requestedSource":"OpenClaw default (auto)"},"mode":{"requested":"full","requestedSource":"derived fro
+
+$ openclaw exec-policy show --agent support --json  [exit 0]
+{"configPath":"/data/pr227240/run-head/openclaw.json","approvalsPath":"/data/pr227240/run-head/state/state/openclaw.sqlite#exec_approvals_config","approvalsExists":false,"effectivePolicy":{"note":"Effective exec policy is the host approvals policy intersected with requested tools.exec policy. Per-session /exec overrides are not included; run /exec in the relevant session to inspect its current defaults.","scopes":[{"scopeLabel":"tools.exec","configPath":"tools.exec","host":{"requested":"auto","requestedSource":"OpenClaw default (auto)"},"mode":{"requested":"full","requestedSource":"derived fro
+
+$ openclaw exec-policy show --agent main  [exit 0]
+TERMINAL ACCESS · main — OFF
+
+── PROFILE ────────────────────────────────────
+
+Agent: messaging ← active
+
+── CHECK RESULTS ──────────────────────────────
+
+exec: Excluded by policy
+  messaging profile (agents.entries.main.tools.profile)
+process: Excluded by policy
+  messaging profile (agents.entries.main.tools.profile)
+
+Based on: local configuration
+
+── COMMAND APPROVALS (LOCAL) ──────────────────
+
+auto · full · no approval prompts · fallback deny
+Approvals State: defaults (no stored overrides)
+Command approvals do not grant tool access.
+Per-session /exec overrides are not included; run /exec i
+
+$ openclaw exec-policy show --agent support  [exit 0]
+TERMINAL ACCESS · support — UNVERIFIED
+
+── PROFILE ────────────────────────────────────
+
+Agent: full ← active
+
+── CHECK RESULTS ──────────────────────────────
+
+exec: Allowed by configuration; execution unverified
+process: Allowed by configuration; execution unverified
+
+Based on: local configuration
+
+── COMMAND APPROVALS (LOCAL) ──────────────────
+
+auto · full · no approval prompts · fallback deny
+Approvals State: defaults (no stored overrides)
+Command approvals do not grant tool access.
+Per-session /exec overrides are not included; run /exec in the relevant session to inspect its current defau
+
+ALL_HEAD_ASSERTIONS_PASSED
+PROOF_HEAD_EXIT=0
