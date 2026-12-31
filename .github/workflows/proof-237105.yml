@@ -1,0 +1,385 @@
+name: Proof-PTY-237105
+'on':
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - name: Checkout PR head SHA
+        uses: actions/checkout@v4
+        with:
+          ref: a90cd73fdf776b1dcdb16e3a43a208fb54ec8aa3
+          fetch-depth: 0
+
+      - name: Setup Node 24.24.0 and install deps
+        uses: ./.github/actions/setup-node-env
+        with:
+          node-version: "24.24.0"
+          install-bun: "false"
+          cache-mode: "off"
+          dependency-cache: "false"
+
+      - name: Write PTY proof driver outside repo
+        shell: bash
+        run: |
+          mkdir -p /tmp/proof-driver
+          cat > /tmp/proof-driver/pty-bare-help-proof.mjs <<'PROOF_EOF'
+          #!/usr/bin/env node
+          // Interactive PTY proof for bare nested parent help (no stderr filtering, banner setting unset).
+          // Usage: node pty-bare-help-proof.mjs <LABEL> <treeDir> <cmd> <nested> <leaf> <nodeBin> <outDir>
+          // - Uses util-linux `script -qec` to allocate a real PTY on stdin/stdout.
+          // - OPENCLAW_HIDE_BANNER is unset in every run (default banner setting).
+          // - Node >=24.24.0 so entry.ts's Node security-patch advisory does not write to stderr.
+          // - Fresh isolated empty HOME and OPENCLAW_STATE_DIR per invocation.
+
+          import { spawnSync } from "node:child_process";
+          import fs from "node:fs";
+          import os from "node:os";
+          import path from "node:path";
+
+          const [label, treeDir, cmd, nested, leaf, nodeBin, outDir] = process.argv.slice(2);
+          if (!label || !treeDir || !cmd || !nested || !leaf || !nodeBin || !outDir) {
+            throw new Error(
+              "usage: node pty-bare-help-proof.mjs <label> <treeDir> <cmd> <nested> <leaf> <nodeBin> <outDir>",
+            );
+          }
+
+          fs.mkdirSync(outDir, { recursive: true });
+          const entry = path.join(treeDir, "dist", "entry.js");
+          const buildInfo = JSON.parse(fs.readFileSync(path.join(treeDir, "dist", "build-info.json"), "utf8"));
+          const usageNeedle = `Usage: openclaw ${cmd} ${nested}`;
+
+          const stripAnsi = (s) =>
+            s
+              .replace(/\x1b\][^\x07\x1b]*(?:\x07|\x1b\\)/g, "")
+              .replace(/\x1b\[[0-9;?]*[ -/]*[@-~]/g, "")
+              .replace(/\x1b[()][A-Za-z0-9]/g, "")
+              .replace(/\r/g, "");
+
+          function shq(value) {
+            return `'${String(value).replaceAll("'", "'\\''")}'`;
+          }
+
+          function listFiles(root) {
+            const out = [];
+            const walk = (dir) => {
+              for (const name of fs.readdirSync(dir).sort()) {
+                const full = path.join(dir, name);
+                const st = fs.lstatSync(full);
+                if (st.isDirectory()) {
+                  walk(full);
+                } else {
+                  out.push(`${path.relative(root, full)} (${st.size}B)`);
+                }
+              }
+            };
+            walk(root);
+            return out;
+          }
+
+          function baseEnv(home, state, invalidConfig, workDir) {
+            const env = {
+              PATH: `${path.dirname(nodeBin)}:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`,
+              LANG: process.env.LANG ?? "C.UTF-8",
+              TERM: "xterm-256color",
+              HOME: home,
+              OPENCLAW_STATE_DIR: state,
+            };
+            if (invalidConfig) {
+              const badCfg = path.join(workDir, "invalid.json");
+              fs.writeFileSync(badCfg, '{"unknownTopLevelKeyForTest": true}\n');
+              env.OPENCLAW_CONFIG_PATH = badCfg;
+            }
+            return env;
+          }
+
+          function runPtyCase({ id, args, invalidConfig, merged }) {
+            const home = fs.mkdtempSync(path.join(os.tmpdir(), `oc-pty-home-${id}-`));
+            const state = path.join(home, "state");
+            fs.mkdirSync(state, { recursive: true });
+            const workDir = fs.mkdtempSync(path.join(os.tmpdir(), `oc-pty-err-${id}-`));
+            const errFile = path.join(workDir, "stderr.bin");
+
+            const envPairs = Object.entries(baseEnv(home, state, invalidConfig, workDir)).map(
+              ([k, v]) => `${k}=${shq(v)}`,
+            );
+            // `env -i` guarantees OPENCLAW_HIDE_BANNER is NOT set at all.
+            const innerArgs = [nodeBin, entry, ...args].map(shq).join(" ");
+            const redirect = merged ? "" : ` 2>${shq(errFile)}`;
+            const innerCmd = `env -i ${envPairs.join(" ")} ${innerArgs}${redirect}`;
+
+            const r = spawnSync("script", ["-qec", innerCmd, "/dev/null"], {
+              encoding: "utf8",
+              timeout: 90000,
+              env: { PATH: process.env.PATH ?? "/usr/local/bin:/usr/bin:/bin", LANG: "C.UTF-8" },
+              input: "",
+              maxBuffer: 16 * 1024 * 1024,
+            });
+
+            const stateFilesAfter = listFiles(state);
+            const homeOtherFiles = fs
+              .readdirSync(home)
+              .filter((name) => name !== "state")
+              .map((name) => `HOME/${name}`);
+
+            const terminalClean = stripAnsi(r.stdout ?? "");
+            const nonEmptyLines = terminalClean.split("\n").filter((l) => l.trim().length > 0);
+            const firstLine = nonEmptyLines[0] ?? "";
+
+            const stderrRaw = !merged && fs.existsSync(errFile) ? fs.readFileSync(errFile, "utf8") : "";
+            const stderrClean = stripAnsi(stderrRaw);
+
+            const result = {
+              id,
+              merged,
+              invalidConfig,
+              argv: ["node", "dist/entry.js", ...args],
+              exitStatus: r.status,
+              signal: r.signal,
+              stdoutIsTty: true,
+              stdinIsTty: true,
+              stderrIsTty: merged,
+              stderrRawBytes: merged ? null : Buffer.byteLength(stderrRaw),
+              stderrBytes: merged ? null : Buffer.byteLength(stderrClean),
+              stderrText: merged ? null : stderrClean,
+              firstNonEmptyLine: firstLine,
+              startsWithUsage: firstLine.trimEnd().startsWith(`${usageNeedle} `),
+              exactUsageFirstLine: firstLine.trimEnd() === `${usageNeedle} [options] [command]`,
+              hasCommandsHeader: /Commands:/.test(terminalClean),
+              hasHelpSubcommandRow: /(^|\n)\s*help \[command\]/.test(terminalClean),
+              hasConfigInvalid: /config is invalid/i.test(terminalClean + "\n" + stderrClean),
+              stateFilesCreated: stateFilesAfter,
+              homeTopLevelEntriesOtherThanState: homeOtherFiles,
+            };
+
+            const recordBase = path.join(outDir, `${label.replaceAll(/[^A-Za-z0-9_-]/g, "_")}-${id}`);
+            fs.writeFileSync(`${recordBase}.transcript.clean.txt`, terminalClean);
+            fs.writeFileSync(`${recordBase}.transcript.raw.bin`, Buffer.from(r.stdout ?? "", "utf8"));
+            if (!merged) {
+              fs.writeFileSync(`${recordBase}.stderr.clean.txt`, stderrClean);
+            }
+            fs.rmSync(home, { recursive: true, force: true });
+            fs.rmSync(workDir, { recursive: true, force: true });
+            return result;
+          }
+
+          function runNonPtyCase({ id, args, invalidConfig }) {
+            const home = fs.mkdtempSync(path.join(os.tmpdir(), `oc-np-home-${id}-`));
+            const state = path.join(home, "state");
+            fs.mkdirSync(state, { recursive: true });
+            const workDir = fs.mkdtempSync(path.join(os.tmpdir(), `oc-np-w-${id}-`));
+            const env = baseEnv(home, state, invalidConfig, workDir);
+            const r = spawnSync(nodeBin, [entry, ...args], {
+              encoding: "utf8",
+              timeout: 90000,
+              env,
+              input: "",
+              maxBuffer: 16 * 1024 * 1024,
+            });
+            const stateFilesAfter = listFiles(state);
+            const out = stripAnsi(r.stdout ?? "");
+            const err = stripAnsi(r.stderr ?? "");
+            const firstLine = out.split("\n").find((l) => l.trim().length > 0) ?? "";
+            const res = {
+              id,
+              argv: ["node", "dist/entry.js", ...args],
+              invalidConfig,
+              exitStatus: r.status,
+              stdoutRawBytes: Buffer.byteLength(r.stdout ?? ""),
+              stderrRawBytes: Buffer.byteLength(r.stderr ?? ""),
+              stdoutBytes: Buffer.byteLength(out),
+              stderrBytes: Buffer.byteLength(err),
+              stdoutCleanBytes: Buffer.byteLength(out),
+              stderrCleanBytes: Buffer.byteLength(err),
+              stdoutFirstLine: firstLine,
+              stderrFirstLine: err.split("\n").find((l) => l.trim().length > 0) ?? "",
+              stdout: out,
+              stderr: err,
+              stateFilesCreated: stateFilesAfter,
+            };
+            const recordBase = path.join(outDir, `${label.replaceAll(/[^A-Za-z0-9_-]/g, "_")}-nonpty-${id}`);
+            fs.writeFileSync(`${recordBase}.stdout.txt`, r.stdout ?? "");
+            fs.writeFileSync(`${recordBase}.stderr.txt`, r.stderr ?? "");
+            fs.rmSync(home, { recursive: true, force: true });
+            fs.rmSync(workDir, { recursive: true, force: true });
+            return res;
+          }
+
+          const parentPath = [cmd, nested];
+          const leafArgs = cmd === "system" && nested === "heartbeat" ? [...parentPath, leaf] : [...parentPath, leaf, "--node", "x"];
+          const leafHelpArgs = [...parentPath, leaf, "--help"];
+
+          const ptyCases = [
+            { id: "A1-bare-fresh-merged-pty", args: parentPath, invalidConfig: false, merged: true },
+            { id: "A2-bare-invalid-merged-pty", args: parentPath, invalidConfig: true, merged: true },
+            { id: "B1-bare-fresh-split-stderr", args: parentPath, invalidConfig: false, merged: false },
+            { id: "B2-bare-invalid-split-stderr", args: parentPath, invalidConfig: true, merged: false },
+            { id: "C1-leaf-invalid-split-stderr", args: leafArgs, invalidConfig: true, merged: false },
+            { id: "C2-leaf-no-help-invalid-split-stderr", args: [...parentPath, leaf], invalidConfig: true, merged: false },
+            { id: "C3-help-flag-fresh", args: [...parentPath, "--help"], invalidConfig: false, merged: false },
+            { id: "C4-help-subcommand-fresh", args: [...parentPath, "help"], invalidConfig: false, merged: false },
+          ];
+
+          const nonPtyMatrix = [
+            { id: "bare", args: parentPath, invalidConfig: false },
+            { id: "help-flag", args: [...parentPath, "--help"], invalidConfig: false },
+            { id: "help-sub", args: [...parentPath, "help"], invalidConfig: false },
+            { id: "help-leaf", args: [...parentPath, "help", leaf], invalidConfig: false },
+            { id: "unknown", args: [...parentPath, "nope"], invalidConfig: false },
+            { id: "dash-nope", args: [...parentPath, "--", "-nope"], invalidConfig: false },
+            { id: "dash-help", args: [...parentPath, "--", "--help"], invalidConfig: false },
+            { id: "dash", args: [...parentPath, "-"], invalidConfig: false },
+            { id: "json", args: [...parentPath, "--json"], invalidConfig: false },
+            { id: "bare-invalid-config", args: parentPath, invalidConfig: true },
+            { id: "leaf-invalid-config", args: leafArgs, invalidConfig: true },
+            { id: "leaf-help", args: leafHelpArgs, invalidConfig: false },
+          ];
+
+          const nodeVersionReported = spawnSync(nodeBin, ["-v"], { encoding: "utf8" }).stdout.trim();
+          console.log(`##### ${label} commit=${buildInfo.commit} buildId=${buildInfo.buildId} node=${nodeVersionReported} #####`);
+          console.log(`OPENCLAW_HIDE_BANNER=<unset via env -i> | PTY via script -qec | state dir starts empty | NO stderr line filtering`);
+
+          const ptyResults = [];
+          for (const c of ptyCases) {
+            const res = runPtyCase(c);
+            ptyResults.push(res);
+            console.log(`\n=== PTY ${res.id} :: openclaw ${res.argv.slice(2).join(" ")} (invalidConfig=${res.invalidConfig}) ===`);
+            if (res.merged) {
+              console.log(`exit=${res.exitStatus} (stdin/stdout/stderr all on one PTY, merged transcript)`);
+            } else {
+              console.log(`exit=${res.exitStatus} stderrBytes=${res.stderrBytes} (stdout on PTY, stderr separate pipe)`);
+            }
+            console.log(`firstNonEmptyLine=${JSON.stringify(res.firstNonEmptyLine)} exactUsageFirstLine=${res.exactUsageFirstLine} helpCmdRow=${res.hasHelpSubcommandRow} hasConfigInvalid=${res.hasConfigInvalid}`);
+            console.log(`stateFilesCreated=${JSON.stringify(res.stateFilesCreated)} homeOther=${JSON.stringify(res.homeTopLevelEntriesOtherThanState)}`);
+            if (res.stderrBytes > 0) {
+              console.log(`STDERR(${res.stderrBytes}B)=${JSON.stringify(res.stderrText)}`);
+            }
+            console.log("--- captured terminal text ---");
+            console.log(res.merged ? "" : "");
+            const recPath = path.join(outDir, `${label.replaceAll(/[^A-Za-z0-9_-]/g, "_")}-${res.id}.transcript.clean.txt`);
+            process.stdout.write(fs.readFileSync(recPath, "utf8"));
+            console.log("--- end captured terminal text ---");
+          }
+
+          console.log(`\n##### Non-PTY matrix ${label} (stdout/stderr pipes, NO_COLOR=1, OPENCLAW_HIDE_BANNER unset, stderr UNFILTERED) #####`);
+          const nonPtyResults = [];
+          for (const c of nonPtyMatrix) {
+            const res = runNonPtyCase(c);
+            nonPtyResults.push(res);
+            console.log(
+              `${res.id} | openclaw ${res.argv.slice(2).join(" ")} | exit=${res.exitStatus} stdout=${res.stdoutBytes}B stderr=${res.stderrBytes}B | stdoutFirst=${JSON.stringify(res.stdoutFirstLine)} | stderrFirst=${JSON.stringify(res.stderrFirstLine)} | stateFiles=${res.stateFilesCreated.length}`,
+            );
+          }
+
+          const summary = {
+            label,
+            treeDir,
+            nodeVersion: nodeVersionReported,
+            commit: buildInfo.commit,
+            buildId: buildInfo.buildId,
+            pty: ptyResults.map(({ stderrText: _t, ...rest }) => rest),
+            nonPty: nonPtyResults.map(({ stdout: _o, stderr: _e, ...rest }) => rest),
+          };
+          fs.writeFileSync(
+            path.join(outDir, `${label.replaceAll(/[^A-Za-z0-9_-]/g, "_")}.summary.json`),
+            JSON.stringify(summary, null, 2),
+          );
+          PROOF_EOF
+          node --check /tmp/proof-driver/pty-bare-help-proof.mjs
+
+      - name: Verify exact HEAD commit and clean tree before build
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "a90cd73fdf776b1dcdb16e3a43a208fb54ec8aa3"
+          test -z "$(git status --porcelain)"
+          echo "HEAD=$(git rev-parse HEAD)"
+
+      - name: Build HEAD dist (cliStartup) and verify build-info
+        shell: bash
+        run: |
+          set -euo pipefail
+          export OPENCLAW_RUN_NODE_SKIP_DTS_BUILD=1
+          export OPENCLAW_BUILD_WORKER_DEPLOY_BUNDLE=0
+          export OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB=5120
+          export GIT_COMMIT="a90cd73fdf776b1dcdb16e3a43a208fb54ec8aa3"
+          node --import ./scripts/tsx.mjs scripts/build-all.mts cliStartup
+          node scripts/copy-bundled-plugin-metadata.mjs
+          cat dist/build-info.json
+          node -e 'const b=require("./dist/build-info.json"); if(b.commit!=="a90cd73fdf776b1dcdb16e3a43a208fb54ec8aa3") throw new Error("build-info commit mismatch: "+b.commit)'
+
+      - name: Run vitest on HEAD
+        shell: bash
+        run: |
+          set -euo pipefail
+          export OPENCLAW_VITEST_RUNTIME=node
+          export NO_COLOR=1
+          node scripts/run-vitest.mjs run --config test/vitest/vitest.cli.config.ts src/cli/nodes-cli.plugin-registration.test.ts src/cli/program/preaction.test.ts --maxWorkers=1
+
+      - name: Run PTY and non-PTY proof on HEAD dist (banner unset, unfiltered stderr)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/pty-proof-head
+          node /tmp/proof-driver/pty-bare-help-proof.mjs HEAD . "nodes" "camera" "list" "$(command -v node)" /tmp/pty-proof-head
+
+      - name: Checkout BASE 25530aa6967d cleanly
+        shell: bash
+        run: |
+          set -euo pipefail
+          git checkout --detach 25530aa6967d9b09f5f317b91bbec9d8d64ebb5e
+          test "$(git rev-parse HEAD)" = "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+          test -z "$(git status --porcelain)"
+
+      - name: Build BASE dist (clean base commit) and verify build-info
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf dist
+          export OPENCLAW_RUN_NODE_SKIP_DTS_BUILD=1
+          export OPENCLAW_BUILD_WORKER_DEPLOY_BUNDLE=0
+          export OPENCLAW_TSDOWN_MAX_OLD_SPACE_MB=5120
+          unset GIT_COMMIT
+          node --import ./scripts/tsx.mjs scripts/build-all.mts cliStartup
+          node scripts/copy-bundled-plugin-metadata.mjs
+          cat dist/build-info.json
+          node -e 'const b=require("./dist/build-info.json"); if(b.commit!=="25530aa6967d9b09f5f317b91bbec9d8d64ebb5e") throw new Error("BASE build-info commit mismatch: "+b.commit)'
+
+      - name: Run PTY and non-PTY proof on BASE dist (banner unset, unfiltered stderr)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/pty-proof-base
+          node /tmp/proof-driver/pty-bare-help-proof.mjs BASE . "nodes" "camera" "list" "$(command -v node)" /tmp/pty-proof-base
+
+      - name: Run vitest on clean BASE with HEAD regression tests overlaid (expect RED)
+        shell: bash
+        run: |
+          set +e
+          export OPENCLAW_VITEST_RUNTIME=node
+          export NO_COLOR=1
+          git checkout a90cd73fdf776b1dcdb16e3a43a208fb54ec8aa3 -- src/cli/nodes-cli.plugin-registration.test.ts src/cli/program/preaction.test.ts
+          node scripts/run-vitest.mjs run --config test/vitest/vitest.cli.config.ts src/cli/nodes-cli.plugin-registration.test.ts src/cli/program/preaction.test.ts --maxWorkers=1 > /tmp/vitest-base-overlay.log 2>&1
+          code=$?
+          cat /tmp/vitest-base-overlay.log
+          echo "BASE_WITH_HEAD_TESTS_EXIT=$code" >> /tmp/vitest-base-overlay.log
+          git checkout 25530aa6967d9b09f5f317b91bbec9d8d64ebb5e -- .
+          echo "BASE_WITH_HEAD_TESTS_EXIT=$code"
+          if [ "$code" -eq 0 ]; then echo "ERROR: expected BASE to fail with HEAD tests"; exit 1; fi
+          exit 0
+
+      - name: Upload proof logs and raw transcripts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pty-proof-237105
+          path: |
+            /tmp/pty-proof-head
+            /tmp/pty-proof-base
+            /tmp/vitest-base-overlay.log
+          retention-days: 1
