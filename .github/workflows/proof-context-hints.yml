@@ -1,0 +1,77 @@
+name: Proof Context Hints
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [proof-context-hints]
+
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - spec: state-schema
+            headSha: 8b929df8233d30a3da3eeb49e536c30bdd6ff538
+            baseSha: ad5e4b2a1162a97688daa503af7fc15356f6f209
+          - spec: sandbox-registry
+            headSha: 32b21147da142591ad38244140750e0808ed09e7
+            baseSha: ad5e4b2a1162a97688daa503af7fc15356f6f209
+          - spec: plugin-catalog
+            headSha: 033d016287e89e445ed9a875fddfbd3ae0665c05
+            baseSha: 4a5e46d504622b4fce731c726314e80c7f1f4632
+          - spec: catalog-creds
+            headSha: 9645413f1fbe4cd701885127e7057e40965d645f
+            baseSha: 4a5e46d504622b4fce731c726314e80c7f1f4632
+          - spec: skill-upload
+            headSha: ea80fa228e41df285e2dc4cd5546888606d28a4b
+            baseSha: ad5e4b2a1162a97688daa503af7fc15356f6f209
+          - spec: heartbeat-scratch
+            headSha: e5b6ef82170368502b50517ac754313e3520b87d
+            baseSha: ad5e4b2a1162a97688daa503af7fc15356f6f209
+          - spec: plugin-host-links
+            headSha: 4afc432c7d4ed83fc4b022c186e9ff6f3bd32bc5
+            baseSha: 4a5e46d504622b4fce731c726314e80c7f1f4632
+    steps:
+      - name: Checkout PR HEAD
+        uses: actions/checkout@v4
+        with:
+          repository: wangmiao0668000666/openclaw
+          ref: ${{ matrix.headSha }}
+          path: head
+
+      - name: Checkout BASE
+        uses: actions/checkout@v4
+        with:
+          repository: openclaw/openclaw
+          ref: ${{ matrix.baseSha }}
+          path: base
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24.22.1
+          cache: pnpm
+          cache-dependency-path: head/pnpm-lock.yaml
+
+      - name: Install dependencies (base)
+        working-directory: base
+        run: pnpm install --frozen-lockfile
+
+      - name: Install dependencies (head)
+        working-directory: head
+        run: pnpm install --frozen-lockfile
+
+      - name: Run proof harness
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/wangmiao0668000666/openclaw/proof/profile-hints-runner/scripts/proof-context-hints.mts -o /tmp/proof-context-hints.mts
+          echo -n "${{ matrix.baseSha }}" > base/.git-base-sha
+          cd head
+          BASE_ROOT="$GITHUB_WORKSPACE/base" node --import ./scripts/tsx.mjs /tmp/proof-context-hints.mts "${{ matrix.spec }}"
